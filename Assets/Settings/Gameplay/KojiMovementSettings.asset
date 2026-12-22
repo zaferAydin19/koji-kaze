@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 046f4e3669c5dd84bada29a0d93989b4, type: 3}
+  m_Name: KojiMovementSettings
+  m_EditorClassIdentifier: KojiKaze.Runtime::KojiKaze.Player.KojiMovementSettings
+  runSpeed: 8
+  jumpHeight: 2.6
+  timeToApex: 0.38
+  fallGravityMultiplier: 1.7
+  apexGravityMultiplier: 0.6
+  apexVelocityThreshold: 1.5
+  maxFallSpeed: 22
+  coyoteTime: 0.08
+  jumpBufferTime: 0.1
+  rollBufferTime: 0.1
+  bodySize: {x: 0.8, y: 1.6}
+  hurtboxInset: {x: 0.24, y: 0.2}
+  groundCheckDistance: 0.06
+  edgeRadius: 0.04
+  flipUnlocked: 1
+  flipsPerAirtime: 1
+  flipDuration: 0.32
+  flipVerticalBoost: 0
+  groundRollUnlocked: 1
+  rollStartDuration: 0.06
+  rollActiveDuration: 0.34
+  rollEndDuration: 0.1
+  rollHeightRatio: 0.5
+  allowChainRoll: 1
+  tapCancelsRoll: 1
+  ceilingBehavior: 0
+  maxRollExtension: 3
+  airSwipeDown: 0
+  diveSpeed: 24
+  physicsRate: 60

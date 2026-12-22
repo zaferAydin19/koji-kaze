@@ -1,0 +1,18 @@
+{
+    "name": "KojiKaze.Editor",
+    "rootNamespace": "KojiKaze.EditorTools",
+    "references": [
+        "KojiKaze.Runtime"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
