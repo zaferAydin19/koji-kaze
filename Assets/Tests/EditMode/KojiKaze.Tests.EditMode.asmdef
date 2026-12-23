@@ -3,6 +3,7 @@
     "rootNamespace": "KojiKaze.Tests",
     "references": [
         "KojiKaze.Runtime",
+        "KojiKaze.Editor",
         "UnityEngine.TestRunner",
         "UnityEditor.TestRunner"
     ],
