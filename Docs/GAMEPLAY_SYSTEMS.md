@@ -1,6 +1,6 @@
 # KOJI KAZE — Gameplay Systems
 
-**Belge sürümü:** Foundation v1.1 (taslak) · **Son güncelleme:** 2026-12-22
+**Belge sürümü:** Foundation v1.1 (taslak) · **Son güncelleme:** 2026-12-23
 Etiketler: ✅ KESİN · 💡 ÖNERİ · ❓ AÇIK (bkz. `OPEN_DESIGN_DECISIONS.md`)
 
 Bu belge hareket, yetenek, kombo ve skor sistemlerini **tasarım** ve **teknik mimari** açısından tanımlar. Sayısal değerler başlangıç önerileridir; oyun testleriyle dengelenecektir.
@@ -133,10 +133,21 @@ Aşağıdaki karşılaştırma, kararın gerekçesi ve olası bir geçiş ihtiya
 💡 **ÖNERİ — Faz 03'te ölçülecek doğrulama kriterleri** (ana test cihazı Galaxy Tab S9 FE üzerinde):
 1. Aynı zıplama 50 kez tekrarlandığında tepe yüksekliğindeki fark ≤ %1.
 2. Zemin parçalarının birleşim yerlerinde takılma: 0.
-3. Yerde taklada çarpışma alanı küçülüp büyürken beklenmeyen itilme veya sıçrama: 0 (Faz 06'da ölçülür).
+3. Yerde taklada çarpışma alanı küçülüp büyürken beklenmeyen itilme veya sıçrama: 0 (Faz 07'da ölçülür).
 4. Cihazda kararlı 60 FPS.
 
 Bu kriterlerden biri sağlanamazsa kinematik yaklaşıma (3) geçiş **önerilir**; geçiş ürün sahibinin onayıyla yapılır.
+
+📝 **Test gözlemi — Faz 03 sonuçları (2026-12-23):**
+
+| Kriter | Sonuç | Kaynak |
+|---|---|---|
+| 1. 50 zıplamada tepe farkı ≤ %1 | ✅ %0,00 (tepe 2,50 birim; ayardaki hedef 2,6 — fark, sabit zaman adımlı hesaptan gelir ve her zıplamada aynıdır) | Otomatik PlayMode testi |
+| 2. Zemin birleşimlerinde takılma: 0 | 🟡 Test parkurunda takılma görülmedi; ancak parkurdaki iki zemin parçası arasında çukur olduğu için bitişik zemin birleşimi henüz ayrıca test edilmedi | Otomatik parkur testi |
+| 3. Yerde taklada itilme/sıçrama: 0 | 🟡 Otomatik testlerde (alçak engel, uzun tünel, zincirleme yerde takla) ölüm veya beklenmeyen davranış yok; itilme ayrıca ölçülmedi | Otomatik PlayMode testleri |
+| 4. Cihazda kararlı 60 FPS | 🟡 Ürün sahibi cihazda hareketi akıcı ve başarılı buldu; FPS ve en kötü kare süresi sayısal olarak raporlanmadı | Galaxy Tab S9 FE, ürün sahibi testi |
+
+Ürün sahibinin cihaz testinde otomatik koşu, zıplama hissi ve Yerde Takla **başarılı** bulundu. Hibrit yaklaşımdan kinematik yaklaşıma geçmeyi gerektiren bir sorun görülmedi.
 
 💡 **ÖNERİ — Unity 6.7 notu:** Projede Unity'nin yeni 2D fizik paketi (`com.unity.2d.physics`, PhysicsCore2D) ve klasik `Physics2D` birlikte mevcut. Varsayılan olarak, olgunluğu ve doküman bolluğu nedeniyle klasik `Physics2D` kullanılması önerilir. Yeni paket Faz 03'te küçük bir denemeyle değerlendirilebilir.
 

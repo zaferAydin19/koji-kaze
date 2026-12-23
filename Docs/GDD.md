@@ -25,6 +25,8 @@ Tüm tasarım belgelerinde her madde üç durumdan biriyle işaretlenir:
 | `GAMEPLAY_SYSTEMS.md` | Hareket, yetenek, kombo, skor sistemleri ve teknik mimari önerisi |
 | `LEVEL_DESIGN.md` | Dünya ve bölüm tasarım prensipleri |
 | `ANIMATION_AND_FEEL.md` | Animasyon, fizik, efekt, ses ve oyun hissi |
+| `ART_PIPELINE.md` | Karakter ve arka plan çizim şartnamesi, sunum katmanının yapısı, gerçek Koji üretim akışı |
+| `ArtReferences/` | Görsel referanslar. `ArtReferences/Koji/koji-master-reference.png`: Koji ana karakter referansı (üretim sprite'ı değil) |
 | `DEVELOPMENT_ROADMAP.md` | Aşamalı geliştirme planı |
 | `OPEN_DESIGN_DECISIONS.md` | Karar bekleyen konular ve karar kaydı |
 
@@ -76,18 +78,29 @@ Belgelerde iki farklı "takla" vardır; karışmaması için şu adlar kullanıl
 
 ✅ **KESİN**
 - Genç bir ninja.
+- **Ana karakter referansı (2026-12-23):** `Docs/ArtReferences/Koji/koji-master-reference.png`. Tasarım referansıdır, üretim sprite'ı değildir (`ART_PIPELINE.md` §3).
 - Lacivert ve siyah ninja kıyafeti.
-- **Turuncu/kırmızı atkı — imza görsel unsuru.**
-- İfade gücü yüksek gözler.
-- Kendine özgü kafa bandı.
-- Dinamik ve estetik silüet.
+- Sivri, dağınık ve karakteristik koyu saçlar.
+- **Turuncu/kırmızı uzun atkı — imza görsel unsuru.** İnce bir ip veya şerit gibi değil; geniş, kumaş hissi veren, hareket sırasında doğal dalgalanan bir form.
+- İfadeli, kararlı gözler.
+- **Düz turuncu kafa bandı; üzerinde sembol, logo veya işaret yok** (2026-12-23 kararı).
+- **Gümüş bilek koruyucular** ve **sırtta kın** (yeni Run tasarımı, 2026-12-23).
+- 📦 ~~Turuncu kafa bandı; ortasında ürün sahibinin tasarladığı **özgün beyaz sembol.**~~ Sembol ürün sahibinin orijinal kaynak dosyasından birebir alınır; şekli, oranları ve çizgileri hiçbir şekilde değiştirilmez, yeniden yorumlanmaz, Japonca veya başka bir karakterle değiştirilmez. *(Arşiv; sembol kullanılmıyor, dosyaları saklanıyor.)*
+- Kafa bandının arkasında **iki kısa turuncu uç**; atkıdan bağımsız ve daha küçük hareketlerle.
+- Turuncu detaylı kemer ve aksesuarlar.
+- Sanat tarzı: **Stylized Cartoon Action.** İri kafa oranı (~2,5–3 baş boyu), atletik ve çevik görünüm.
+- Dinamik ve estetik silüet; küçük ekranda güçlü okunabilirlik.
 - Koşu, zıplama, takla, yerde takla, kesme, düşme, iniş ve özel hareketlerde atkı, vücut ve uzuvlar akıcı hareket etmeli.
+- **Üretim (OD-15 revizyon 2, 2026-12-23):** Koji **2D skeletal rig** ile canlandırılır (Unity 2D Animation + PSD Importer). Run, Jump, Flip, GroundRoll, Land, Dead ve Slash aynı rig üzerinden üretilir. Saç kontrollü ikincil hareket; atkı ve bant uçları ayrı kemik zincirleri; Flip ve GroundRoll rig animasyonu; iniş squash & stretch destekleyici efekt. Fizik, hareket ve çarpışma animasyondan bağımsızdır. Görseller ve rig parçaları ürün sahibi tarafından (ChatGPT ile); Unity entegrasyonu, rig ve animasyon teknik liderde. Standart: `ART_PIPELINE.md` §3, §9, §9.10. Geçiş R0–R5 (§7).
+- 📦 ~~**Üretim (OD-15 revizyonu, 2026-12-23):** Koji'nin bütün animasyonları **kare kare (frame-by-frame) sprite animasyonudur** (Unity Animator + tek SpriteRenderer; klipler: Run, Jump = Rise/Apex/Fall, Flip, GroundRoll, Slash, Land). Kemikli rig ana yöntem olarak kullanılmaz. Atkı ve kafa bandı uçları her karenin içinde çizilir; takla ve yerde takla dönüşleri karelerde çizilir; iniş squash & stretch kodla, destekleyici efekt olarak kalır. Animasyon fizik konumunu ve çarpışmayı hiçbir koşulda değiştirmez. Görseller ve animasyon kareleri ürün sahibi tarafından (ChatGPT ile) hazırlanır; Unity entegrasyonu, sprite animasyon sistemi ve teknik optimizasyon teknik liderdedir. Standart: `ART_PIPELINE.md` §11. (📦 Önceki karar — kemikli parçalı 2D rig, prosedürel atkı — arşivdir.)~~
 
 💡 **ÖNERİ**
 - Silüet testi: Koji siyah dolgu olarak bile her pozda tanınabilmeli (oyun hızında okunabilirlik için). Bu, yerde takladaki "top" pozu için de geçerli.
 - Atkı aynı zamanda **hız ve yön göstergesi** olarak kullanılabilir (hızlandıkça daha yatay dalgalanır).
 
-❓ **AÇIK:** Hikâye / karakter arka planı (OD-22), sanat üretim yöntemi (OD-15), kafa bandının sarkan uçları olup olmayacağı (OD-15 kapsamında).
+💡 **ÖNERİ — renk paleti ve çizim standartları:** Ana referans esas alınır; yaklaşık HEX değerleri `ART_PIPELINE.md` §3.2'de öneri olarak durur (OD-32, onay bekliyor).
+
+❓ **AÇIK:** Hikâye / karakter arka planı (OD-22); renk paleti ve çizim standartlarının kesinleşmesi (OD-32); ~~üretim yönteminin ilk koşu pozu teknik denemesinden sonra yeniden değerlendirilmesi (OD-15 kalan kısmı)~~ (OD-15 revizyon 2 ile kapandı).
 
 ---
 
@@ -272,7 +285,7 @@ Ayrıntı: `ANIMATION_AND_FEEL.md`
 - Her aşamada test edilebilir küçük teslimatlar.
 - `GAMEPLAY_SYSTEMS.md`'deki katmanlı, modüler mimari **prensip olarak kabul edilmiştir.**
 
-💡 **Not:** Desteklenecek en düşük cihaz özelliği ayrıca kararlaştırılmadı; Faz 13 testlerinde ölçülerek önerilecek (OD-17 notu). Fizik yaklaşımlarının karşılaştırması: `GAMEPLAY_SYSTEMS.md` §3.1.
+💡 **Not:** Desteklenecek en düşük cihaz özelliği ayrıca kararlaştırılmadı; Faz 14 testlerinde ölçülerek önerilecek (OD-17 notu). Fizik yaklaşımlarının karşılaştırması: `GAMEPLAY_SYSTEMS.md` §3.1.
 
 ---
 
@@ -292,3 +305,7 @@ Bu konular brief'te geçmiyor. Karar verilene kadar tasarıma eklenmeyecekler:
 |---|---|---|
 | Foundation v1.0 | 2026-12-22 | Master Game Design Brief'ten ilk taslak oluşturuldu |
 | Foundation v1.1 | 2026-12-22 | OD-01 (zıplama/takla), OD-02, OD-08, OD-12, bölüm uzunluğu ve 60 FPS kararları işlendi; Yerde Takla (Ground Roll) mekaniği eklendi; terim notu ve kontrol şeması tablosu eklendi; OD-27 (hibrit hareket motoru) ve OD-17 (Galaxy Tab S9 FE, 60 FPS, responsive tasarım) kararları işlendi |
+| Foundation v1.1 | 2026-12-23 | Faz 03 kapanış kaydı ve Galaxy Tab S9 FE test gözlemleri eklendi (`DEVELOPMENT_ROADMAP.md`, `GAMEPLAY_SYSTEMS.md` §3.1); iniş squash & stretch yaklaşımının korunması kaydedildi (`ANIMATION_AND_FEEL.md` §3.5); Faz 04 onayı ve yol haritası yeniden sıralaması; OD-15 kısmi kararları (maket, Animator prototipi, atkı, kafa bandı uçları); `ART_PIPELINE.md` eklendi |
+| Foundation v1.1 | 2026-12-23 | Koji ana karakter referansı kabul edildi (`ArtReferences/Koji/koji-master-reference.png`); karakter özellikleri, özgün sembol kuralı, iri kafa oranı, iki kısa turuncu bant ucu ve geniş kumaş atkı işlendi; OD-15: kemikli parçalı 2D rig + alternatif sprite, görev dağılımı; OD-32 (palet ve çizim standartları, öneri) açıldı |
+| Foundation v1.1 | 2026-12-23 | **OD-15 revizyonu:** animasyon mimarisi kare kare sprite animasyonuna geçti (atkı ve bant uçları karelerde, Flip/GroundRoll dönüşleri karelerde, squash & stretch kodla, 656 × 600 px / 282,5 PPU başlangıç standardı, G1–G5 geçiş planı). Rig bölümleri arşivlendi (`ART_PIPELINE.md` §11, `ANIMATION_AND_FEEL.md` §4 ve §10) |
+| Foundation v1.1 | 2026-12-23 | **OD-15 revizyon 2:** animasyon mimarisi 2D skeletal rig'e döndü (2D Animation + PSD Importer; saç ikincil hareket, atkı ve bant uçları kemik zinciri, Flip/GroundRoll rig animasyonu, squash & stretch korunur, state resolver korunur). Esas tasarım yeni Run kareleri (gümüş bilek koruyucu, sırtta kın). Kafa bandı sembolü kaldırıldı. Kare kare çalışmalar arşiv olarak korunur. |
