@@ -17,9 +17,18 @@ namespace KojiKaze.Tests
     /// <summary>
     /// Faz 04 sunum katmanı — Game sahnesi üzerinde gerçek zamanlama testleri.
     /// En önemli kural: animasyon hiçbir koşulda hareketin fiziksel başlangıcını geciktirmez.
+    /// Testler üç görselle de çalışır: 3D Koji V001 (Game.unity'nin varsayılanı, prototip entegrasyonu 2026-12-24),
+    /// skeletal rig ve Faz 04 maketi.
     /// </summary>
+    [TestFixture(KojiVisualSwitcher.VisualMode.Model3D)]
+    [TestFixture(KojiVisualSwitcher.VisualMode.Rig)]
+    [TestFixture(KojiVisualSwitcher.VisualMode.Mannequin)]
     public sealed class PresentationPlayModeTests
     {
+        readonly KojiVisualSwitcher.VisualMode visual;
+
+        public PresentationPlayModeTests(KojiVisualSwitcher.VisualMode visual) => this.visual = visual;
+
         /// <summary>Girdi katmanından (-100) önce niyet verir: gerçek dokunuşla aynı kare sırası.</summary>
         [DefaultExecutionOrder(-150)]
         sealed class IntentInjector : MonoBehaviour
@@ -79,8 +88,12 @@ namespace KojiKaze.Tests
             flow = Object.FindAnyObjectByType<LevelFlow>();
             Assert.IsNotNull(flow, "Game sahnesi Faz 04 kurucusuyla kurulmuş olmalı.");
             koji = flow.Koji;
-            driver = koji.GetComponentInChildren<KojiAnimationDriver>(true);
-            Assert.IsNotNull(driver, "Maket Koji (KojiAnimationDriver) sahnede olmalı.");
+            var switcher = koji.GetComponent<KojiVisualSwitcher>();
+            Assert.IsNotNull(switcher, "Görsel anahtarı sahnede olmalı.");
+            switcher.SetMode(visual);
+            yield return null;
+            driver = koji.GetComponentInChildren<KojiAnimationDriver>(false);
+            Assert.IsNotNull(driver, $"{visual} görselinin KojiAnimationDriver'ı etkin olmalı.");
 
             helpers = new GameObject("TestHelpers");
             injector = helpers.AddComponent<IntentInjector>();
@@ -123,15 +136,21 @@ namespace KojiKaze.Tests
         // ------------------------------------------------------------------ Sahne
 
         [UnityTest]
-        public IEnumerator Scene_HasMannequinActive_AndGrayboxHidden()
+        public IEnumerator Scene_HasSelectedVisualActive_AndGrayboxHidden()
         {
             var switcher = koji.GetComponent<KojiVisualSwitcher>();
             Assert.IsNotNull(switcher);
-            Assert.AreEqual(KojiVisualSwitcher.VisualMode.Mannequin, switcher.Mode);
+            Assert.IsTrue(switcher.HasRig, "Game.unity'de skeletal rig Koji olmalı.");
+            Assert.IsTrue(switcher.Has3D, "Game.unity'de 3D Koji olmalı.");
+            Assert.AreEqual(visual, switcher.Mode);
             Assert.IsTrue(driver.gameObject.activeInHierarchy);
             Assert.IsFalse(koji.transform.Find("Visual").gameObject.activeSelf);
             Assert.IsNotNull(driver.Animator.runtimeAnimatorController);
-            Assert.AreEqual(3, koji.GetComponentsInChildren<ClothChain>().Length, "Atkı + iki kafa bandı ucu.");
+            // Maket: atkı + iki kafa bandı ucu şeridi. Rig: bant uçları çizili, yalnızca atkı şeridi.
+            // 3D: şerit yok (saç ve bant kuyrukları KojiSpringChain ile; atkı kuyruğu V001'de yok).
+            int expected = visual == KojiVisualSwitcher.VisualMode.Rig ? 1
+                : visual == KojiVisualSwitcher.VisualMode.Model3D ? 0 : 3;
+            Assert.AreEqual(expected, koji.GetComponentsInChildren<ClothChain>().Length, "Şerit sayısı.");
             Assert.IsNotNull(Object.FindAnyObjectByType<ParallaxBackground>());
             yield return null;
         }
@@ -284,6 +303,9 @@ namespace KojiKaze.Tests
         [UnityTest]
         public IEnumerator Scarf_ReactsToMoves_StaysBehindAndAboveFloor()
         {
+            if (visual == KojiVisualSwitcher.VisualMode.Model3D)
+                Assert.Ignore("3D Koji V001 modelinde atkı kuyruğu yok (V002 tasarım işi). Saç ve bant yayları " +
+                              "Koji3DR2PlayModeTests / Koji3DGamePlayModeTests'te test edilir.");
             var chains = koji.GetComponentsInChildren<ClothChain>();
             yield return WaitUntilRunning();
             var scarf = System.Array.Find(chains, c => c.Kind == ClothChain.ChainKind.Scarf);
@@ -344,6 +366,15 @@ namespace KojiKaze.Tests
                 var tip = c.Solver.Positions[c.Solver.Count - 1];
                 Assert.Less(Vector2.Distance(tip, c.Anchor.position), 2f, c.name + " yeniden doğmada uzamamalı.");
             }
+            if (visual == KojiVisualSwitcher.VisualMode.Model3D)
+            {
+                // 3D: şerit yok; saç (≤ 10°) ve bant (≤ 3 × 12°) yayları ışınlanmada savrulmamalı.
+                var springs = koji.GetComponentsInChildren<KojiKaze.Presentation.Koji3D.KojiSpringChain>();
+                Assert.AreEqual(5, springs.Length, "3 saç + 2 bant zinciri.");
+                foreach (var sc in springs)
+                    Assert.LessOrEqual(sc.TipDeflection(), sc.Bones[0].name.StartsWith("Hair_") ? 10.05f : 36.5f,
+                        sc.Bones[0].name + " yeniden doğmada savrulmamalı.");
+            }
         }
 
         // ------------------------------------------------------------------ Parallax ve ekran oranları
@@ -393,7 +424,7 @@ namespace KojiKaze.Tests
         [UnityTest, Explicit("Ekran görüntüsü üretir; yalnızca elle çalıştırılır.")]
         public IEnumerator Capture_Screenshots()
         {
-            string folder = Path.Combine(Application.dataPath, "..", "Logs", "Faz04Screens");
+            string folder = Path.Combine(Application.dataPath, "..", "Logs", "Faz04Screens", visual.ToString());
             Directory.CreateDirectory(folder);
             var cam = Camera.main;
 
