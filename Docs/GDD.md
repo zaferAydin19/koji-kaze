@@ -26,7 +26,7 @@ Tüm tasarım belgelerinde her madde üç durumdan biriyle işaretlenir:
 | `LEVEL_DESIGN.md` | Dünya ve bölüm tasarım prensipleri |
 | `ANIMATION_AND_FEEL.md` | Animasyon, fizik, efekt, ses ve oyun hissi |
 | `ART_PIPELINE.md` | Karakter ve arka plan çizim şartnamesi, sunum katmanının yapısı, gerçek Koji üretim akışı |
-| `ArtReferences/` | Görsel referanslar. `ArtReferences/Koji/koji-master-reference.png`: Koji ana karakter referansı (üretim sprite'ı değil) |
+| `ArtReferences/` | Görsel referanslar. `ArtReferences/Koji/Design/koji-master-reference.png`: Koji ana karakter referansı (üretim sprite'ı değil) |
 | `DEVELOPMENT_ROADMAP.md` | Aşamalı geliştirme planı |
 | `OPEN_DESIGN_DECISIONS.md` | Karar bekleyen konular ve karar kaydı |
 
@@ -78,7 +78,7 @@ Belgelerde iki farklı "takla" vardır; karışmaması için şu adlar kullanıl
 
 ✅ **KESİN**
 - Genç bir ninja.
-- **Ana karakter referansı (2026-12-23):** `Docs/ArtReferences/Koji/koji-master-reference.png`. Tasarım referansıdır, üretim sprite'ı değildir (`ART_PIPELINE.md` §3).
+- **Ana karakter referansı (2026-12-23):** `Docs/ArtReferences/Koji/Design/koji-master-reference.png`. Tasarım referansıdır, üretim sprite'ı değildir (`ART_PIPELINE.md` §3).
 - Lacivert ve siyah ninja kıyafeti.
 - Sivri, dağınık ve karakteristik koyu saçlar.
 - **Turuncu/kırmızı uzun atkı — imza görsel unsuru.** İnce bir ip veya şerit gibi değil; geniş, kumaş hissi veren, hareket sırasında doğal dalgalanan bir form.

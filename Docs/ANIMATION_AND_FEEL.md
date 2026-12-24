@@ -128,7 +128,7 @@ Bu ilke, checkpoint'siz ve adil bir oyun için zorunludur.
 
 ~~✅ **KESİN (OD-15, 2026-12-23 — gerçek Koji):**~~ (📦 arşiv; biçim kuralları geçerli, prosedürel yöntem geçersiz)
 - ~~Atkı gerçek karakterde de **prosedürel hareket sistemini** (yöntem A) korur.~~
-- Ana referanstaki (`Docs/ArtReferences/Koji/koji-master-reference.png`) arkaya savrulan büyük turuncu parça **uzun atkıdır.**
+- Ana referanstaki (`Docs/ArtReferences/Koji/Design/koji-master-reference.png`) arkaya savrulan büyük turuncu parça **uzun atkıdır.**
 - Atkı **ince bir ip veya şerit gibi görünmez.** Geniş, kumaş hissi veren, hareket sırasında doğal dalgalanan bir formu vardır; genişliği uca doğru daralır, kıvrımlarda kumaş katlanması hissi verir.
 - Kafa bandının arkasında **iki kısa turuncu uç** vardır. Bu uçlar atkıdan **bağımsız** hareket eder (ayrı zincir, daha kısa, daha az dalgalanma).
 - Görsel uygulama: `ART_PIPELINE.md` §3.7.
@@ -243,7 +243,7 @@ Bu ilke, checkpoint'siz ve adil bir oyun için zorunludur.
 
 ## 10. Görsel stil
 
-✅ **KESİN:** Bold 2D Cartoon; Koji için **Stylized Cartoon Action** tarzı (2026-12-23, ana referans: `Docs/ArtReferences/Koji/koji-master-reference.png`). İri kafa oranı (~2,5–3 baş boyu), atletik ve çevik görünüm, küçük ekranda güçlü silüet.
+✅ **KESİN:** Bold 2D Cartoon; Koji için **Stylized Cartoon Action** tarzı (2026-12-23, ana referans: `Docs/ArtReferences/Koji/Design/koji-master-reference.png`). İri kafa oranı (~2,5–3 baş boyu), atletik ve çevik görünüm, küçük ekranda güçlü silüet.
 
 💡 **ÖNERİ — renk paleti ve çizim standartları (OD-32):** Ana referans esas alınır; referanstan ölçülen yaklaşık HEX değerleri ve çizim standartları `ART_PIPELINE.md` §3.2 ve §3.4'te **öneri** olarak durur, ürün sahibi onaylayana kadar kesinleşmez.
 

@@ -59,10 +59,10 @@ Oyun dünyasında **1 birim** (Unity unit) temel ölçüdür. Aşağıdaki değe
 ### 3.1 Ana referans
 
 ✅ **KESİN (2026-12-23)**
-- **Ana karakter referansı (MASTER CHARACTER REFERENCE):** `Docs/ArtReferences/Koji/koji-master-reference.png`
+- **Ana karakter referansı (MASTER CHARACTER REFERENCE):** `Docs/ArtReferences/Koji/Design/koji-master-reference.png`
 - Bu görsel **tasarım referansıdır, üretim sprite'ı değildir.** Doğrudan oyuna alınmaz, otomatik olarak parçalara ayrılmaz.
 - Mevcut dosya 436 × 578 px, arka planlı ve kırpılmış bir görseldir. Tasarım kararları için yeterli; ölçü ve çizgi kalınlığı için Character Concept v1 ve A-pose referansı kullanılır.
-- **Referans önceliği (2026-12-23):** 1) Master referans — genel kimlik, renkler, tasarım dili. 2) Character Concept v1 (`koji-character-concept-v1.png`) — gerçek görünüm ve koşu pozu. 3) ~~Orijinal sembol (`koji-symbol-original.png`) — değiştirilemez kaynak~~ (📦 sembol kaldırıldı, §3.3). **Rig için (2026-12-23, revizyon 2):** esas tasarım **yeni Run kareleri** (`Docs/ArtReferences/Koji/Run/1–7.png`); katman yapısı, duruş ve kemik konumları A-pose referansından (`koji-apose-base_v001.png`, §9). İkisi çeliştiğinde tasarım Run karelerinden alınır; farklar §9.10'da listelenir.
+- **Referans önceliği (2026-12-23):** 1) Master referans — genel kimlik, renkler, tasarım dili. 2) Character Concept v1 (`koji-character-concept-v1.png`) — gerçek görünüm ve koşu pozu. 3) ~~Orijinal sembol (`koji-symbol-original.png`) — değiştirilemez kaynak~~ (📦 sembol kaldırıldı, §3.3). **Rig için (2026-12-23, revizyon 2):** esas tasarım **yeni Run kareleri** (`Docs/ArtReferences/Koji/Poses/Run/koji-pose-run-01…07_v001.png`); katman yapısı, duruş ve kemik konumları A-pose referansından (`koji-apose-base_v001.png`, §9). İkisi çeliştiğinde tasarım Run karelerinden alınır; farklar §9.10'da listelenir.
 
 ✅ **KESİN (GDD §2 ve 2026-12-23 kararları) — korunacak özellikler**
 - Lacivert/siyah ninja kıyafeti.
@@ -111,8 +111,8 @@ Notlar:
 - Sembol, ürün sahibinin **orijinal kaynak dosyasından birebir** alınır ve karakter dosyasında **kilitli, ayrı bir katman** (`HeadbandSymbol`) olarak kullanılır.
 - Görsel üretim araçlarıyla üretilen çizimlerdeki sembol kullanılmaz; her pozda kaynak dosyadaki sembol yerleştirilir. (Character Concept v1'deki sembol araç tarafından yeniden çizilmiştir ve orijinalden farklıdır; kullanılmaz.)
 - **Dosyalar:**
-  - Orijinal kaynak (değiştirilmez, korunur): `Docs/ArtReferences/Koji/koji-symbol-original.png` — 512 × 512, şeffaf zemin, gri `#808080`.
-  - Üretim kopyası: `ArtSource/Koji/Symbol/koji-symbol-cream.png` — yalnızca renk krem-beyaza (`#FDF5E8`) çevrildi (ürün sahibi onayı, 2026-12-23). Her pikselin saydamlık değeri orijinalle **birebir aynıdır** (512 × 512 pikselin tamamı karşılaştırıldı, fark 0); şekil, çizgi, oran ve kıvrımlar değişmedi.
+  - Orijinal kaynak (değiştirilmez, korunur): `Docs/ArtReferences/Koji/_Archive/koji-symbol-original.png` — 512 × 512, şeffaf zemin, gri `#808080`.
+  - Üretim kopyası: `ArtSource/Koji/_Archive/Symbol/koji-symbol-cream.png` — yalnızca renk krem-beyaza (`#FDF5E8`) çevrildi (ürün sahibi onayı, 2026-12-23). Her pikselin saydamlık değeri orijinalle **birebir aynıdır** (512 × 512 pikselin tamamı karşılaştırıldı, fark 0); şekil, çizgi, oran ve kıvrımlar değişmedi.
 - **İzin verilen dönüşümler:** taşıma, döndürme, **orantılı** ölçekleme. **Yasak:** eğme, bükme, perspektif, orantısız ölçekleme, yeniden çizme, kenar/şekil düzeltme.
 
 💡 **ÖNERİ**
@@ -383,14 +383,14 @@ Atkı ve kafa bandı zincirleri dünya koordinatında çalışır; bağlantı no
 > ✅ **YENİDEN GEÇERLİ (revizyon 2, 2026-12-23):** Bu bölümün tamamı rig için geçerlidir. Değişiklikler: esas tasarım yeni Run kareleridir, kemik mimarisi genişletildi, sembol kaldırıldı ve açık işler yeniden açıldı — hepsi §9.10'da.
 >
 > 📦 Önceki not (revizyon 1, arşiv): Bu bölümün rig'e ait kısımları artık uygulanmaz. O dönemde geçerli kalanlar:
-> - A-pose referansı, kol düzeltmesi çalışma kopyası ve `ArtSource/Koji/koji-apose_v001.psd` **silinmez**; kare çizimleri için **model sayfası ve ölçü şablonu** olarak kullanılır (oranlar, renkler, `_Guide` katmanındaki zemin çizgisi, pivot ve çarpışma kutusu).
+> - A-pose referansı, kol düzeltmesi çalışma kopyası ve `ArtSource/Koji/_Archive/APose/koji-apose_v001.psd` **silinmez**; kare çizimleri için **model sayfası ve ölçü şablonu** olarak kullanılır (oranlar, renkler, `_Guide` katmanındaki zemin çizgisi, pivot ve çarpışma kutusu).
 > - §9.1'deki saydamlık kuralı (alfa otomatik 255'e çekilmez, kenar yumuşatması korunur) ve §9.2'deki koordinat sistemleri kare çiziminde de geçerlidir.
 > - §9.6.1'deki açık işler (Scarf/Head ve Torso/Leg_R sıra uyumsuzlukları, `Foot_R` yeniden çizimi, sol omuz kapağı rötuşu) rig için gerekliydi; ~~artık kapandı~~ → **revizyon 2'de yeniden açık** (§9.10).
 
 ### 9.1 Referans dosyası
 
 ✅ **KESİN (2026-12-23)**
-- **A-pose rig referansı:** `Docs/ArtReferences/Koji/koji-apose-base_v001.png`. Koji'nin rig ve animasyon üretiminde kullanılacak ana A-pose referansıdır. Karakter tasarımı ve poz bu görselden alınır; teknik lider tasarımı yeniden yorumlamaz.
+- **A-pose rig referansı:** `Docs/ArtReferences/Koji/_Archive/koji-apose-base_v001.png`. Koji'nin rig ve animasyon üretiminde kullanılacak ana A-pose referansıdır. Karakter tasarımı ve poz bu görselden alınır; teknik lider tasarımı yeniden yorumlamaz.
 - Görsel **tek parça (düz) bir resimdir; katmanlı PSD/PSB değildir.** Tek parça sprite olarak Unity'ye alınmaz, otomatik olarak parçalanmaz ve araçla değiştirilmez. Parçalar §9.6'daki süreçle ürün sahibi tarafından ayrılır.
 - **Korunacak özellikler:** chibi oranlar ve büyük kafa, sivri koyu lacivert saç, turuncu kafa bandı, koyu lacivert yüz maskesi ve kıyafet, turuncu geniş ve akışkan atkı, turuncu kemer, beyaz (lavanta tonlu) bacak sargıları, turuncu-lacivert ayakkabılar, kalın dış hat ve cel-shading.
 
@@ -476,16 +476,16 @@ Atkı ve kafa bandı zincirleri dünya koordinatında çalışır; bağlantı no
 4. Boşluklar yukarıdaki tabloya göre tamamlanır; dış hat kalınlığı ve gölge tonları referansla aynı tutulur.
 5. `_Guide/Joints` kol işaretleri hedef koordinatlara taşınır.
 
-**Doğrulama:** Ürün sahibi döndürme ve tamamlama sonrasında, `_Guide/Joints` görünür hâlde düz bir kontrol görüntüsü dışa aktarır: `ArtSource/Koji/Checks/koji-apose-armfix-check_v001.png` (aynı 1312 × 1199 tuval). Teknik lider bu görüntüde açıları ve parça uzunluklarını **salt okunur** ölçer, yukarıdaki kabul aralıklarıyla karşılaştırır ve §9.3'ü ölçülen değerlerle günceller.
+**Doğrulama:** Ürün sahibi döndürme ve tamamlama sonrasında, `_Guide/Joints` görünür hâlde düz bir kontrol görüntüsü dışa aktarır: `ArtSource/Koji/_Archive/APose/Checks/koji-apose-armfix-check_v001.png` (aynı 1312 × 1199 tuval). Teknik lider bu görüntüde açıları ve parça uzunluklarını **salt okunur** ölçer, yukarıdaki kabul aralıklarıyla karşılaştırır ve §9.3'ü ölçülen değerlerle günceller.
 
 #### 9.1.3 Uygulama sonucu: çalışma kopyası v001 (2026-12-23)
 
 Ürün sahibinin onayıyla düzeltmeyi teknik lider uyguladı. Döndürme ve dolgu bir betikle yapıldı; görsel yapay zekâ ile yeniden üretilmedi.
 
-- **Çalışma kopyası:** `ArtSource/Koji/Work/koji-apose-armfix_v001/`.
+- **Çalışma kopyası:** `ArtSource/Koji/_Archive/APose/Work/koji-apose-armfix_v001/`.
   - İçinde tam tuval PNG katmanları, gizli `_Work/` klasörü ve birleştirme sırasını açıklayan `LAYERS.md` var.
   - Bu klasör PSD/PSB değildir. Katmanlı üretim dosyası ayrı onayla hazırlanacak.
-- **Kontrol görseli:** `ArtSource/Koji/Checks/koji-apose-armfix-check_v001.png`. Görselde eklemler, eski konumlar, omuz yatayı, açı yayları ve ölçüm etiketleri işaretli.
+- **Kontrol görseli:** `ArtSource/Koji/_Archive/APose/Checks/koji-apose-armfix-check_v001.png`. Görselde eklemler, eski konumlar, omuz yatayı, açı yayları ve ölçüm etiketleri işaretli.
 - **Orijinal PNG değişmedi:** SHA-256 değeri işlem öncesinde ve sonrasında aynı (`27A18604…392D`).
 
 | Ölçüm | Sağ kol (yakın) | Kabul | Sol kol (uzak) | Kabul |
@@ -660,9 +660,9 @@ Bu noktalar kemik değildir; ilgili kemiğin altında boş nesnelerdir (Transfor
 5. **Düzeltilecekler:**
    - `Foot_R` burnu sağa bakacak şekilde **yeniden çizilir; aynalama yapılmaz**, ışık (sol üst) ve gölge yönü korunur (§9.5 madde 1).
    - Kollar eklem pivotları etrafında döndürülerek A-pose tanımına getirilir: sağ ön kol + el dirsek etrafında 17°, sol kol bütün olarak omuz etrafında 10° (§9.1.2). Ardından boşluklar tamamlanır, `_Guide/Joints` kol işaretleri hedef koordinatlara taşınır ve kontrol görüntüsü dışa aktarılır. Orijinal PNG referansı değiştirilmez.
-6. 📦 ~~**Sembol:**~~ (revizyon 2: sembol kullanılmaz, §3.3; aşağıdaki adım arşivdir) `ArtSource/Koji/Symbol/koji-symbol-cream.png`, `HeadbandSymbol` katmanı olarak alınır; yalnızca taşıma, döndürme ve **orantılı** ölçekleme ile ≈ (935, 410) merkezine yerleştirilir; katman kilitlenir. Eğme, bükme, perspektif, orantısız ölçekleme yasaktır (§3.3).
+6. 📦 ~~**Sembol:**~~ (revizyon 2: sembol kullanılmaz, §3.3; aşağıdaki adım arşivdir) `ArtSource/Koji/_Archive/Symbol/koji-symbol-cream.png`, `HeadbandSymbol` katmanı olarak alınır; yalnızca taşıma, döndürme ve **orantılı** ölçekleme ile ≈ (935, 410) merkezine yerleştirilir; katman kilitlenir. Eğme, bükme, perspektif, orantısız ölçekleme yasaktır (§3.3).
 7. **Kalite kontrolü:** Her katman tek başına gösterilerek kontrol edilir: kenar yumuşatması ve orijinal saydamlık korunmuş (alfa elle veya otomatik 255'e çekilmemiş), kenarda arka plan rengi kalıntısı (hale) yok, efekt/maske/karışım modu yok, metin katmanı yok, katman adları §10'a uygun. Yeni çizilen (tamamlanan) bölgelerin iç saydamlığı çevresindeki orijinal piksellerle aynı tutulur.
-8. **Dışa aktarma:** Krita → `Koji.psd`; Photoshop → `Koji.psb` (Maximize Compatibility açık). Düzenlenebilir çalışma dosyası `ArtSource/Koji/koji-apose_v001.kra` (veya `.psd`) olarak saklanır.
+8. **Dışa aktarma:** Krita → `Koji.psd`; Photoshop → `Koji.psb` (Maximize Compatibility açık). Düzenlenebilir çalışma dosyası `ArtSource/Koji/_Archive/APose/koji-apose_v001.kra` (veya `.psd`) olarak saklanır.
 
 #### 9.6.1 Uygulama sonucu: `koji-apose_v001.psd` (2026-12-23)
 
@@ -710,7 +710,7 @@ Gizli bölgeleri tamamlamak için ChatGPT'den aynı karakterin **ayrık parça s
 
 ### 9.10 Revizyon 2: yeni Run tasarımı farkları ve genişletilmiş kemik mimarisi (2026-12-23)
 
-✅ **KESİN:** Esas tasarım yeni Run kareleridir (`Docs/ArtReferences/Koji/Run/1–7.png`). `koji-apose_v001.psd`'nin katman yapısı, duruşu ve kemik konumları temel alınır.
+✅ **KESİN:** Esas tasarım yeni Run kareleridir (`Docs/ArtReferences/Koji/Poses/Run/koji-pose-run-01…07_v001.png`). `koji-apose_v001.psd`'nin katman yapısı, duruşu ve kemik konumları temel alınır.
 
 **Yeniden çizilecek veya eklenecek parçalar (R2, ürün sahibi):**
 
@@ -730,7 +730,9 @@ Gizli bölgeleri tamamlamak için ChatGPT'den aynı karakterin **ayrık parça s
 
 ⚠ A-pose ile Run kareleri arasında göz şekli, saç sivrileri ve oranlarda fark olabilir. R1'de aynı ölçekte karşılaştırılır ve ürün sahibine raporlanır; teknik lider farkları kendiliğinden kapatmaz.
 
-**Genişletilmiş kemik mimarisi (§9.3'teki 16 kemik + 18; toplam 34):**
+**Genişletilmiş kemik mimarisi (§9.3'teki 16 kemik + 19; toplam 35; R1'de doğrulandı):**
+
+✅ Unity'de kemik nesneleri `B_` önekiyle adlandırılır (`B_Head`, `B_UpperArm_R` …). Kemik adı bir katman adıyla aynı olursa PSD Importer kemiğe `_1` ekler; önek bu çakışmayı önler ve animasyon yollarını sabit tutar.
 
 ```
 Root (ayak pivotu (810, 1180), animasyonsuz)
@@ -757,6 +759,57 @@ IK hedefleri (Spin altında): Foot_R_Target, Foot_L_Target (Limb IK); Hand_R_Tar
 - Saç yayı: en fazla ±8°, sönümlü; takla ve yerde taklada `Hair_Tuck` ile basık saç.
 - Zincir simülasyonu sabit adımlı çalışır, kare hızından bağımsızdır; yalnızca sunum katmanındadır.
 
+### 9.11 R1 sonucu: PSD içe aktarma testi (2026-12-23)
+
+- **Kopya:** `ArtSource/Koji/_Archive/APose/koji-apose_v001.psd` → `Assets/Art/Characters/Koji/Rig/R1Test/Koji_R1.psd` (SHA-256 birebir aynı; kaynak değişmedi). İçe aktarıcı: PSD Importer (override), Multiple + Mosaic + Character mode, 565 PPU, mipmap kapalı, gizli katmanlar alınmaz.
+- **Sonuç:** 20 parça (boş `HeadbandSymbol` otomatik dışarıda), doku 1024 × 2048. Parça konumları tuvalde sol alt başlangıçlıdır.
+- **Rig:** 35 kemik `R1RigImportSetup` ile kodla kuruldu (`KojiRigDefinition`); hiyerarşi ve konumlar tabloyla birebir (±0,002 birim). 20 Sprite Skin'in her biri tek kemiğe %100 bağlı, dikdörtgen mesh. Saç, atkı, bant ucu ve kın kemikleri tahmini konumda ve henüz ağırlıksız (katmanları R2'de gelir).
+- **Eklem testi (±15°, ±30°, çekirdek ≈ 28 ana tuval px):** 14 eklemin 12'sinde boşluk yok. `Omuz_L` −15°/−30°'de 22/48 px, `Dirsek_L` −15°/−30°'de 1 px boşluk ⚠ (§9.6.1'deki sol omuz kapağı sorunu; R2'de rötuş).
+- **Taban:** ayakkabının en alt pikseli pivotun ≈ 4–6 ana tuval px altında (kenar yumuşatması dahil). Pivot (810, 1180) korunur; gerekirse R3'te ayrı onayla düzeltilir.
+- ✅ **Karar (2026-12-24):** rig karakteri sağa bakan profil görünümde yeniden çizilir (§9.12).
+- ⚠ **Tasarım bulgusu:** A-pose **kameraya dönük 3/4 açıdır** (iki göz görünür), yeni Run kareleri **sağa bakan profildir** (tek göz, kulak görünür). Kemik döndürmek bakış açısını değiştiremez; Run tasarımıyla uyum için baş, gövde, kollar ve ayakların profil (yan) görünümde yeniden çizilmesi gerekir. Karar ürün sahibinde.
+- **Testler:** EditMode 50 (46 geçti, 4 atlandı — G3), PlayMode 47 (43 geçti, 4 atlandı). Yeni: 7 EditMode + 4 PlayMode rig testi.
+- **Test sahnesi ve APK:** `Assets/Scenes/Tests/RigR1Test.unity` (oyun ölçeğinde 3 Koji, ikisi eklem egzersizinde), `Builds/Android/KojiKaze-R1-RigTest.apk`. Cihaz ölçümü bekleniyor.
+
+### 9.12 R2 şartnamesi: profil rig karakteri (2026-12-24)
+
+✅ Karar: rig karakteri **sağa bakan profil** görünümdedir (Run v2 ile aynı açı). Kameraya yakın taraf Koji'nin **sağ** tarafıdır (`_R` = yakın, `_L` = uzak; ad kuralı değişmez).
+
+**Üretim (ürün sahibi, ChatGPT ile), iki görsel:**
+1. **Birleşik nötr poz** (`Docs/ArtReferences/Koji/Rig/koji-profile-pose_v001.png`): ayakta, sağa bakan profil; kollar gövdeden hafifçe ayrık ve hafif bükük, yakın bacak biraz önde; ayak tabanı düz bir zemin çizgisinde. Kafa / gövde oranı Run v2 `koji-pose-run-01_v001.png` ile aynı.
+2. **Parça sayfası** (`Docs/ArtReferences/Koji/Rig/koji-profile-parts_v001.png`): aynı ölçekte, her parça ayrı ve **tam** çizilmiş (eklemlerde üst üste binecek gizli bölgeler dahil: omuz, dirsek, bilek, kalça, diz, ayak bileği yuvarlak uçlu), parçalar arasında boşluk.
+
+**Teknik şartlar:** gerçek saydam arka plan (PNG), gölge / zemin / yazı yok; karakter boyu ≈ 1100 px; aynı kontur kalınlığı ve palet (§3.2); düz turuncu bant, sembol yok; gümüş bilek koruyucu; sırtta çapraz kın.
+
+**Profil katman listesi (arkadan öne):** `BandTail_Lower`, `BandTail_Upper`, `Scarf_Tail`, `Hand_L`, `Forearm_L`, `UpperArm_L`, `Shin_L`, `Foot_L`, `Thigh_L`, `Scabbard`, `Hair_Back`, `Torso`, `Belt`, `Shin_R`, `Foot_R`, `Thigh_R`, `Head`, `Hair`, `Headband`, `Scarf_Wrap`, `UpperArm_R`, `Forearm_R`, `Hand_R`.
+
+**Teknik lider (görseller gelince):** görsel analizi (saydamlık, ölçek, tutarlılık), parça sayfasından katmanlı `Koji_Profile_v001.psd` hazırlama (yalnızca kesme ve hizalama; büyütme, keskinleştirme veya AI ile tamamlama yok), kemik konumlarını yeniden ölçme, R1 araçları ve testleriyle tekrar içe aktarma ve eklem testi.
+
+#### 9.12.1 Gelen anahtar pozlar ve klasör düzeni (2026-12-24)
+
+- **Gelen:** `Poses/Jump/koji-pose-rise/apex/fall/land_v001.png`, `Poses/Roll/koji-pose-roll_v001.png`. Hepsi 1024 × 1024, gerçek saydam arka plan (%45–70 saydam, %1 yarı saydam kenar), sağa bakan profil, sembolsüz düz turuncu bant, gümüş bilek koruyucu, sırtta kın (Roll'da kın görünmez). Her görselde karakter tuvali dolduracak şekilde ölçeklenmiş, yani görseller arasında ölçek aynı değil. Bu görseller yalnızca açı referansı olduğu için sorun değil, oyunda kullanılmazlar.
+- `koji-pose-apex_v001.png`: saç ucu tuvalin üst kenarına değiyor (en üst satır 0); referans için önemsiz.
+- ✅ **Geldi (2026-12-24):** `Rig/koji-profile-pose_v001.png` (1536 × 1024, karakter 797 × 998 px) ve `Rig/koji-profile-parts_v001.png` (1254 × 1254, 23 ayrı parça). İkisinin de arka planı gerçekten saydam. Pozdaki koyu arka plan ve turuncu parlama yalnızca saydam piksellerin renginde kalmış, oyunda görünmez.
+- ⚠ **Ölçek uyumsuzluğu:** parça sayfasında baş, gövdeye göre yaklaşık yarı boyutta. Saçlı baş 310 px, gövde 259 px genişliğinde. Pozda saçlı baş ≈ 510 px, gövde ≈ 245 px. Yani pozla eşlemek için baş parçaları ×1,0, gövde ve uzuvlar ≈ ×0,5–0,55 küçültülmeli. Büyütme yapılmadığı için tek çözüm bu. Sonuç: karakter ≈ 600 px boyunda olur (çözünürlük yeterli), ama gövde ve uzuvların kontur çizgisi başınkinin yarısı kalınlıkta görünür.
+- ⚠ **Parça içeriği:** `Head` parçasında saç ve kafa bandı çizili (saçsız olmalıydı). Ayrı saç ve kafa bandı parçaları da var; baş üstünde aynı saç iki kez olur, saç yayı küçük açılarla sınırlanır. `Torso` parçasında kemer ve uzak omzun kol çıkıntısı çizili; ayrı kemer de var.
+- ✅ **Parça sayfası yenilendi (2026-12-24, aynı adla, 864 × 1152, 22 parça):** ölçek artık pozla tutarlı. Saç 314 px, kel baş 183 px, gövde 151 px; poza oturtmak için hepsi ≈ ×1,6 ölçekte, kontur kalınlığı aynı. Karakter ≈ 615 px boyunda olur. Baş saçsız ve bantsız, gövde kemersiz ve kolsuz. Arka plan saydam (%2,3 yarı saydam kenar).
+- ⚠ **Yenilenen sayfada eksik veya birleşik parçalar:** atkı kuyruğu yok (bunun yerine kafa bandı uçları iki kez çizilmiş). Ön kol ile yumruk tek parça, bilek bükülmez. Baldır ile ayakkabı tek parça, ayak bileği bükülmez; koşuda ayakkabı baldırla birlikte eğilir. İki fazladan yatay pantolon parçası var ve kullanılmayacak. Arka saç ayrı çizilmemiş; ikinci saç parçası arka saç olarak kullanılabilir.
+- ℹ️ Pozda eller açık, parçalarda yumruk var. Esas tasarım (Run) yumruk olduğu için parçalar geçerli; poz yalnızca yerleşim şablonudur. Pozdaki kın dik, Run'da çapraz; kemikle döndürülür.
+- **Klasör düzeni:** `Docs/ArtReferences/Koji/{Design, Rig, Poses/Run, Poses/Jump, Poses/Roll, _Archive}`, `ArtSource/Koji/{Rig, _Archive/APose, _Archive/Symbol}`. Her klasörün içeriği README'de. Eski referanslar silinmedi, arşive taşındı. Birebir kopya olan `ArtSource/Koji/Frames/Source/Koji_Animation_Concept_v001.png` silindi (aynısı `_Archive/` altında).
+
+#### 9.12.2 Profil PSD, rig ve oyun entegrasyonu (2026-12-24)
+
+- **PSD:** `ArtSource/Koji/Rig/Koji_Profile_v001.psd` (700 × 760, 21 katman), `Tools/ArtPrep/build-profile-psd.ps1` ile parça sayfasından üretildi. Yalnızca kesme, küçültme ve yerleştirme yapıldı (döndürme, büyütme, keskinleştirme, tamamlama yok). Kaynak görseller değişmedi (SHA kontrolü). Yerleşim kontrolü ve katman raporu `ArtSource/Koji/Rig/Checks/`.
+  - Uzuvlar ×0,60, yumruk ve ayakkabı ×0,81 küçültüldü (parça sayfasında uzuvlar pozdaki chibi orana göre uzun çizilmiş). Baş, saç, gövde ve aksesuarlar ×1,0. Uzuvların kontur çizgisi bu yüzden biraz incedir.
+  - Bilek ve ayak bileği ürün sahibi kararıyla kesildi: yumruk sargıdaki ten sınırından, ayakkabı sargının alt satırından ayrıldı. Kesilen yerin altı çizili değil.
+  - Kullanılmayan parçalar: tek bant uçları ×2, kopya düğümlü bant ucu çifti, yatay pantolon ×2. Kafa bandı uçları düğümlü çift olarak tek katmandır (`BandTails`).
+- **Rig:** 35 kemik (`KojiRigDefinition`, 375 PPU, pivot (430, 664)). Karakter ≈ 1,66 birim. 21 Sprite Skin, her biri tek kemiğe %100 bağlı.
+- **Eklem testi (±15°, ±30°):** 14 eklemin 9'u temiz. Ayak bilekleri 47–115 px, sağ bilek 35–66 px, diz −30°'de 6–39 px boşluk gösteriyor (kesilen yerin altı çizili olmadığı için beklenen sonuç).
+- **Klipler:** `Assets/Animation/Koji/Rig/` (Run, Land, Rise, Apex, Fall, Flip, RollStart/Active/End/Drop, Dead), maket zamanlamasından türetildi (`RigAnimationBuilder`). Takla ve yerde takla dönüşü sürücünün Spin katmanında.
+- **Game.unity:** Koji'ye `PresentationRig` eklendi, varsayılan görsel **Rig**. Maket ve kutu görseli anahtarla seçilebilir. Phase 03 (parkur, hareket, girdi, çarpışma) değişmedi.
+- **Geçici:** atkı kuyruğu şerit (ClothChain) olarak çizilir, çünkü parça sayfasında atkı kuyruğu yok. Kafa bandı uçları ve saç şimdilik sabittir; ikincil hareket R3'te gelecek.
+- **APK:** `Builds/Android/KojiKaze-Rig.apk` (32,7 MB). Cihaz testi bekleniyor.
+
 ---
 
 ## 10. Dosya ve katman adlandırma standardı
@@ -765,15 +818,15 @@ IK hedefleri (Spin altında): Foot_R_Target, Foot_L_Target (Limb IK); Hand_R_Tar
 
 | Dosya | Konum |
 |---|---|
-| A-pose referansı | `Docs/ArtReferences/Koji/koji-apose-base_v001.png` |
-| ✅ Rig kaynak PSD (düzenlenen dosya; yeni sürümler `_v002` vb., eski sürümlerin üzerine yazılmaz) | `ArtSource/Koji/koji-apose_v001.psd` (§9.6.1) |
-| ✅ Rig tasarım referansı (Run v2) | `Docs/ArtReferences/Koji/Run/1–7.png` |
+| A-pose referansı | `Docs/ArtReferences/Koji/_Archive/koji-apose-base_v001.png` |
+| ✅ Rig kaynak PSD (düzenlenen dosya; yeni sürümler `_v002` vb., eski sürümlerin üzerine yazılmaz) | `ArtSource/Koji/_Archive/APose/koji-apose_v001.psd` (§9.6.1) |
+| ✅ Rig tasarım referansı (Run v2) | `Docs/ArtReferences/Koji/Poses/Run/koji-pose-run-01…07_v001.png` |
 | 📦 Animasyon kareleri — ana tuval kaynakları (1312 × 1199) | `ArtSource/Koji/Frames/<Clip>/Koji_<Clip>_<NN>.png` (§11.4) |
 | 📦 Animasyon kareleri — Unity (656 × 600, 282,5 PPU) | `Assets/Art/Characters/Koji/Frames/<Clip>/Koji_<Clip>_<NN>.png` (§11.4; G3'ten itibaren, onayla) |
 | 📦 Kare hizalama kontrol görselleri | `ArtSource/Koji/Checks/Frames/<Clip>_check_v<NNN>.png` (§11.7) |
-| 📦 Sembol üretim kopyası (kullanılmaz, silinmez) | `ArtSource/Koji/Symbol/koji-symbol-cream.png` |
-| Kontrol görüntüleri (düz PNG, `_Guide/Joints` görünür) | `ArtSource/Koji/Checks/koji-apose-armfix-check_v001.png` |
-| Kol düzeltmesi çalışma kopyası (tam tuval PNG katmanları + gizli `_Work/`, PSD/PSB değil) | `ArtSource/Koji/Work/koji-apose-armfix_v001/` (`LAYERS.md` birleştirme sırasını verir) |
+| 📦 Sembol üretim kopyası (kullanılmaz, silinmez) | `ArtSource/Koji/_Archive/Symbol/koji-symbol-cream.png` |
+| Kontrol görüntüleri (düz PNG, `_Guide/Joints` görünür) | `ArtSource/Koji/_Archive/APose/Checks/koji-apose-armfix-check_v001.png` |
+| Kol düzeltmesi çalışma kopyası (tam tuval PNG katmanları + gizli `_Work/`, PSD/PSB değil) | `ArtSource/Koji/_Archive/APose/Work/koji-apose-armfix_v001/` (`LAYERS.md` birleştirme sırasını verir) |
 | ✅ Unity'ye giren rig dosyası (R1'de test klasörüne kopya; kesin yol R1 raporunda) | `Assets/Art/Characters/Koji/Rig/Koji.psb` (öneri) |
 | ✅ Atkı ve bant ucu dokuları | PSD içinde `Scarf_Tail`, `BandTail_Upper`, `BandTail_Lower` katmanları (§9.10) |
 | Referanslar | `Docs/ArtReferences/Koji/` |
