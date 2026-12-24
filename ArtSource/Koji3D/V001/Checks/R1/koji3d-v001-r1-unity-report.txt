@@ -1,0 +1,34 @@
+﻿Humanoid otomatik eşleme: 22 kemik eşlendi.
+  beklenen 19 eşlemeden 19 tanesi otomatik doğru.
+Humanoid Avatar: geçerli=True, insan=True
+Generic Avatar: geçerli=True, insan=False
+Mesh: 13747 köşe, 20646 üçgen, 33 kemik, materyal 1 (Universal Render Pipeline/Lit)
+Dinlenme pozu sınırları: min (-0.513, -0.598, -1.667) max (0.513, 0.515, 0.100) (boy 1,113)
+Kemikler: Foot.R (-0.120, 0.090, -0.060), Foot.L (0.120, 0.090, -0.060), Hand.R (-0.335, 0.425, -0.070), Head (0.000, 0.660, -0.070)
+Mesh z aralığı -1,600..0,000 (burun/kemer düğümü tarafı = karakterin önü; saç arkada daha uzun)
+Sağ el x işareti: -X (Unity'de +Z'ye bakan karakter için sağ = +X)
+Koji3D_V001_Generic.fbx klipleri: Koji_V001_Rig|R1_ChainTests (50 kare, humanMotion=False), Koji_V001_Rig|R1_BendTests (100 kare, humanMotion=False)
+Koji3D_V001.fbx klipleri: Koji_V001_Rig|R1_ChainTests (50 kare, humanMotion=True), Koji_V001_Rig|R1_BendTests (100 kare, humanMotion=True)
+
+R1_BendTests: kare başına Humanoid - Generic kemik konum farkı (birim; karakter 1,6 birim)
+  test  0: Generic hareket 0,000 () | Humanoid farkı 0,002 (Forearm.R)
+  test  1: Generic hareket 0,207 (Hand.R) | Humanoid farkı 0,001 (LowerLeg.R)
+  test  2: Generic hareket 0,157 (Foot.R) | Humanoid farkı 0,002 (Forearm.R)
+  test  3: Generic hareket 0,215 (Foot.R) | Humanoid farkı 0,002 (Forearm.R)
+  test  4: Generic hareket 0,255 (Hand.R) | Humanoid farkı 0,002 (Forearm.R)
+  test  5: Generic hareket 0,255 (Hand.R) | Humanoid farkı 0,002 (Forearm.R)
+  test  6: Generic hareket 0,591 (Hair_Top_2) | Humanoid farkı 0,002 (Forearm.R)
+  test  7: Generic hareket 0,389 (BandTail.R_3) | Humanoid farkı 0,002 (Forearm.R)
+  test  8: Generic hareket 0,294 (Hand.L) | Humanoid farkı 0,000 (LowerLeg.R)
+  test  9: Generic hareket 0,943 (Hair_Top_2) | Humanoid farkı 0,000 (LowerLeg.R)
+  test 10: Generic hareket 0,565 (Hair_Top_2) | Humanoid farkı 0,000 (LowerLeg.R)
+  R1_BendTests en büyük fark: 0,002
+
+R1_ChainTests: kare başına Humanoid - Generic kemik konum farkı (birim; karakter 1,6 birim)
+  test  0: Generic hareket 0,000 () | Humanoid farkı 0,002 (Forearm.R)
+  test  1: Generic hareket 0,029 (Hair_Top_2) | Humanoid farkı 0,029 (Hair_Top_2)  >0,01: Hair_Top_2 0,029, Hair_Back_2 0,026
+  test  2: Generic hareket 0,029 (Hair_Top_2) | Humanoid farkı 0,029 (Hair_Top_2)  >0,01: Hair_Top_2 0,029, Hair_Back_2 0,026
+  test  3: Generic hareket 0,190 (BandTail.R_3) | Humanoid farkı 0,190 (BandTail.R_3)  >0,01: BandTail.R_3 0,190, BandTail.L_3 0,162
+  test  4: Generic hareket 0,146 (BandTail.R_3) | Humanoid farkı 0,146 (BandTail.R_3)  >0,01: BandTail.R_3 0,146, BandTail.L_3 0,106
+  test  5: Generic hareket 0,269 (BandTail.R_3) | Humanoid farkı 0,225 (BandTail.R_3)  >0,01: Hair_Top_2 0,018, Hair_Back_2 0,016, BandTail.R_3 0,225, BandTail.L_3 0,191
+  R1_ChainTests en büyük fark: 0,225

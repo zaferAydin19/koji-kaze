@@ -1,0 +1,49 @@
+{
+ "fbx": "D:/Projects/koji-kaze/ArtSource/Koji3D/V001/Export/Koji3D_V001.fbx",
+ "size_bytes": 2767964,
+ "bones_src": 33,
+ "bones_fbx": 33,
+ "bone_names_match": true,
+ "bone_parents_match": true,
+ "verts_src": 13751,
+ "verts_fbx": 13751,
+ "tris_src": 20646,
+ "tris_fbx": 20646,
+ "vertex_groups_match": true,
+ "materials_fbx": [
+  "tripo_material_b55fef85-b3ca-417a-ae3f-d2317543415f.001"
+ ],
+ "images_fbx": [
+  "Color_b55fef85-b3ca-417a-ae3f-d2317543415f",
+  "Color_b55fef85-b3ca-417a-ae3f-d2317543415f.001"
+ ],
+ "actions_fbx": [
+  "Koji_V001_Rig.001|Koji_V001_Rig|R1_BendTests",
+  "Koji_V001_Rig.001|Koji_V001_Rig|R1_ChainTests"
+ ],
+ "import_frame_offset": {
+  "R1_BendTests": 1,
+  "R1_ChainTests": 1
+ },
+ "max_vertex_error_per_test": {
+  "R1_BendTests@0": 1e-06,
+  "R1_BendTests@10": 1e-06,
+  "R1_BendTests@20": 2e-06,
+  "R1_BendTests@30": 2e-06,
+  "R1_BendTests@40": 1e-06,
+  "R1_BendTests@50": 1e-06,
+  "R1_BendTests@60": 1e-06,
+  "R1_BendTests@70": 1e-06,
+  "R1_BendTests@80": 3e-06,
+  "R1_BendTests@90": 1e-06,
+  "R1_BendTests@100": 1e-06,
+  "R1_ChainTests@0": 1e-06,
+  "R1_ChainTests@10": 1e-06,
+  "R1_ChainTests@20": 1e-06,
+  "R1_ChainTests@30": 1e-06,
+  "R1_ChainTests@40": 1e-06,
+  "R1_ChainTests@50": 1e-06
+ },
+ "max_vertex_error": 3e-06,
+ "ok": true
+}

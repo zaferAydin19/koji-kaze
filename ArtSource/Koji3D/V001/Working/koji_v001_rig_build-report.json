@@ -1,0 +1,149 @@
+{
+ "verts": 13751,
+ "tris": 20646,
+ "bounds": [
+  [
+   -0.4428,
+   -0.4342,
+   0.0
+  ],
+  [
+   0.4428,
+   0.4342,
+   1.6
+  ]
+ ],
+ "bones": 33,
+ "deform_bones": 32,
+ "hair_band_verts": 336,
+ "hair_verts": 3774,
+ "rigid": [
+  "ada  2 (879 köşe, merkez [-0.005, 0.047, 0.858]) -> Head",
+  "ada  4 (511 köşe, merkez [-0.388, -0.094, 0.347]) -> Hand.R",
+  "ada  5 (482 köşe, merkez [0.388, -0.093, 0.346]) -> Hand.L",
+  "ada  6 (400 köşe, merkez [0.144, -0.091, 0.05]) -> Foot.L",
+  "ada  7 (395 köşe, merkez [-0.144, -0.091, 0.05]) -> Foot.R",
+  "ada  8 (330 köşe, merkez [-0.002, -0.224, 0.416]) -> Hips",
+  "ada  9 (313 köşe, merkez [-0.002, 0.221, 1.006]) -> Head",
+  "ada 11 (302 köşe, merkez [0.307, -0.06, 0.461]) -> Forearm.L",
+  "ada 12 (291 köşe, merkez [-0.306, -0.058, 0.462]) -> Forearm.R",
+  "ada 13 (234 köşe, merkez [0.15, 0.085, 0.391]) -> Scabbard",
+  "ada 15 (181 köşe, merkez [-0.128, -0.289, 0.969]) -> Head",
+  "ada 16 (177 köşe, merkez [0.134, -0.288, 0.972]) -> Head",
+  "ada 17 (175 köşe, merkez [0.387, -0.08, 0.412]) -> Hand.L",
+  "ada 18 (173 köşe, merkez [-0.387, -0.08, 0.412]) -> Hand.R",
+  "ada 19 (168 köşe, merkez [0.053, -0.238, 0.364]) -> Hips",
+  "ada 20 (163 köşe, merkez [-0.046, -0.235, 0.372]) -> Hips",
+  "ada 21 (104 köşe, merkez [-0.254, 0.085, 0.739]) -> Scabbard",
+  "ada 22 (102 köşe, merkez [-0.195, 0.084, 0.689]) -> Scabbard",
+  "ada 23 (100 köşe, merkez [-0.15, 0.082, 0.649]) -> Scabbard",
+  "ada 24 (93 köşe, merkez [-0.159, -0.126, 0.055]) -> Foot.R",
+  "ada 25 (93 köşe, merkez [0.159, -0.126, 0.055]) -> Foot.L"
+ ],
+ "islands": {
+  "0": "hair",
+  "1": "body",
+  "2": "rigid",
+  "3": "pants",
+  "4": "rigid",
+  "5": "rigid",
+  "6": "rigid",
+  "7": "rigid",
+  "8": "rigid",
+  "9": "rigid",
+  "10": "tail",
+  "11": "rigid",
+  "12": "rigid",
+  "13": "scabbard",
+  "14": "tail",
+  "15": "rigid",
+  "16": "rigid",
+  "17": "rigid",
+  "18": "rigid",
+  "19": "rigid",
+  "20": "rigid",
+  "21": "scabbard",
+  "22": "scabbard",
+  "23": "scabbard",
+  "24": "rigid",
+  "25": "rigid"
+ },
+ "tails": [
+  [
+   "R",
+   10,
+   [
+    [
+     -0.002,
+     0.221,
+     1.006
+    ],
+    [
+     -0.084,
+     0.274,
+     0.927
+    ],
+    [
+     -0.255,
+     0.372,
+     0.78
+    ],
+    [
+     -0.331,
+     0.312,
+     0.627
+    ]
+   ]
+  ],
+  [
+   "L",
+   14,
+   [
+    [
+     -0.002,
+     0.221,
+     1.006
+    ],
+    [
+     0.081,
+     0.222,
+     0.927
+    ],
+    [
+     0.132,
+     0.277,
+     0.781
+    ],
+    [
+     0.124,
+     0.29,
+     0.668
+    ]
+   ]
+  ]
+ ],
+ "unweighted_verts": 0,
+ "overweight_verts": 0,
+ "max_influences": 4,
+ "bend_tests": [
+  "00_Dinlenme",
+  "01_Dirsek_90",
+  "02_Diz_90",
+  "03_Kalca_45",
+  "04_Omuz_60_yana",
+  "05_Omuz_60_one",
+  "06_Govde_one",
+  "07_Kafa_donus",
+  "08_Kosu_genis",
+  "09_Top_GroundRoll",
+  "10_Takla_Flip"
+ ],
+ "chain_tests": [
+  "00_Dinlenme",
+  "01_Sac_geri",
+  "02_Sac_ileri",
+  "03_Bant_ruzgar",
+  "04_Bant_yana",
+  "05_Kosu_ruzgar"
+ ]
+}

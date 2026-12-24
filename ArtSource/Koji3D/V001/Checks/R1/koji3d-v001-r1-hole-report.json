@@ -1,0 +1,82 @@
+{
+ "bend/00_Dinlenme": {
+  "side": 1,
+  "front": 0
+ },
+ "bend/01_Dirsek_90": {
+  "side": 1,
+  "front": 0,
+  "close0_side": 0,
+  "close1_front": 0
+ },
+ "bend/02_Diz_90": {
+  "side": 1,
+  "front": 0,
+  "close0_side": 0
+ },
+ "bend/03_Kalca_45": {
+  "side": 1,
+  "front": 0,
+  "close0_side": 0,
+  "close1_front": 0
+ },
+ "bend/04_Omuz_60_yana": {
+  "side": 1,
+  "front": 0,
+  "close0_front": 0
+ },
+ "bend/05_Omuz_60_one": {
+  "side": 1,
+  "front": 0,
+  "close0_side": 0
+ },
+ "bend/06_Govde_one": {
+  "side": 2,
+  "front": 0,
+  "close0_side": 0
+ },
+ "bend/07_Kafa_donus": {
+  "side": 0,
+  "front": 2,
+  "close0_front": 1,
+  "close1_q34": 0
+ },
+ "bend/08_Kosu_genis": {
+  "side": 2,
+  "front": 2
+ },
+ "bend/09_Top_GroundRoll": {
+  "side": 1,
+  "front": 6,
+  "close0_side": 0
+ },
+ "bend/10_Takla_Flip": {
+  "side": 3,
+  "front": 0,
+  "close0_side": 0
+ },
+ "chain/00_Dinlenme": {
+  "side": 1,
+  "back": 0
+ },
+ "chain/01_Sac_geri": {
+  "side": 1,
+  "back": 3
+ },
+ "chain/02_Sac_ileri": {
+  "side": 1,
+  "back": 0
+ },
+ "chain/03_Bant_ruzgar": {
+  "side": 1,
+  "back": 0
+ },
+ "chain/04_Bant_yana": {
+  "side": 1,
+  "back": 0
+ },
+ "chain/05_Kosu_ruzgar": {
+  "side": 2,
+  "back": 0
+ }
+}

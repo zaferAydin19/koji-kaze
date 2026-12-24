@@ -1,0 +1,64 @@
+{
+ "fbx": "D:/Projects/koji-kaze/ArtSource/Koji3D/V001/Export/Koji3D_V001_Anims.fbx",
+ "size_bytes": 1906252,
+ "actions": [
+  "Koji_V001_Rig.001|Koji_V001_Rig|Apex",
+  "Koji_V001_Rig.001|Koji_V001_Rig|Fall",
+  "Koji_V001_Rig.001|Koji_V001_Rig|Flip",
+  "Koji_V001_Rig.001|Koji_V001_Rig|GroundRollActive",
+  "Koji_V001_Rig.001|Koji_V001_Rig|GroundRollEnd",
+  "Koji_V001_Rig.001|Koji_V001_Rig|GroundRollStart",
+  "Koji_V001_Rig.001|Koji_V001_Rig|Land",
+  "Koji_V001_Rig.001|Koji_V001_Rig|Rise",
+  "Koji_V001_Rig.001|Koji_V001_Rig|Run"
+ ],
+ "clips": {
+  "Run": {
+   "frames": 25,
+   "max_bone_error": 2e-06,
+   "import_offset": 1
+  },
+  "Rise": {
+   "frames": 13,
+   "max_bone_error": 1e-06,
+   "import_offset": 1
+  },
+  "Apex": {
+   "frames": 13,
+   "max_bone_error": 1e-06,
+   "import_offset": 1
+  },
+  "Fall": {
+   "frames": 13,
+   "max_bone_error": 1e-06,
+   "import_offset": 1
+  },
+  "Land": {
+   "frames": 13,
+   "max_bone_error": 1e-06,
+   "import_offset": 1
+  },
+  "Flip": {
+   "frames": 25,
+   "max_bone_error": 1e-06,
+   "import_offset": 1
+  },
+  "GroundRollStart": {
+   "frames": 7,
+   "max_bone_error": 2e-06,
+   "import_offset": 1
+  },
+  "GroundRollActive": {
+   "frames": 13,
+   "max_bone_error": 1e-06,
+   "import_offset": 1
+  },
+  "GroundRollEnd": {
+   "frames": 7,
+   "max_bone_error": 2e-06,
+   "import_offset": 1
+  }
+ },
+ "max_bone_error": 2e-06,
+ "ok": true
+}

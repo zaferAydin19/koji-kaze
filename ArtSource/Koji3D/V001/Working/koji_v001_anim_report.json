@@ -1,0 +1,92 @@
+{
+ "fps": 24,
+ "clips": {
+  "Run": {
+   "frames": 24,
+   "seconds": 1.0,
+   "loop": true,
+   "lowest_vertex_z_min_max": [
+    0.001,
+    0.036
+   ],
+   "loop_seam_max_bone_offset": 0.0,
+   "loop_seam_accel": 0.016862,
+   "loop_max_inner_accel": 0.059228
+  },
+  "Rise": {
+   "frames": 12,
+   "seconds": 0.5,
+   "loop": false,
+   "lowest_vertex_z_min_max": [
+    0.01,
+    0.0209
+   ]
+  },
+  "Apex": {
+   "frames": 12,
+   "seconds": 0.5,
+   "loop": false,
+   "lowest_vertex_z_min_max": [
+    0.01,
+    0.0714
+   ]
+  },
+  "Fall": {
+   "frames": 12,
+   "seconds": 0.5,
+   "loop": false,
+   "lowest_vertex_z_min_max": [
+    0.0134,
+    0.0714
+   ]
+  },
+  "Land": {
+   "frames": 12,
+   "seconds": 0.5,
+   "loop": false,
+   "lowest_vertex_z_min_max": [
+    -0.0019,
+    0.036
+   ]
+  },
+  "Flip": {
+   "frames": 24,
+   "seconds": 1.0,
+   "loop": false,
+   "lowest_vertex_z_min_max": [
+    0.0714,
+    0.3095
+   ]
+  },
+  "GroundRollStart": {
+   "frames": 6,
+   "seconds": 0.25,
+   "loop": false,
+   "lowest_vertex_z_min_max": [
+    -0.1258,
+    0.036
+   ]
+  },
+  "GroundRollActive": {
+   "frames": 12,
+   "seconds": 0.5,
+   "loop": true,
+   "lowest_vertex_z_min_max": [
+    -0.0905,
+    -0.0905
+   ],
+   "loop_seam_max_bone_offset": 0.0,
+   "loop_seam_accel": 0.0,
+   "loop_max_inner_accel": 0.0
+  },
+  "GroundRollEnd": {
+   "frames": 6,
+   "seconds": 0.25,
+   "loop": false,
+   "lowest_vertex_z_min_max": [
+    -0.1258,
+    0.036
+   ]
+  }
+ }
+}
