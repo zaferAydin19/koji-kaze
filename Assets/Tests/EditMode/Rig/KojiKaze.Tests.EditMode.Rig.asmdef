@@ -1,0 +1,26 @@
+{
+    "name": "KojiKaze.Tests.EditMode.Rig",
+    "rootNamespace": "KojiKaze.Tests.Rig",
+    "references": [
+        "KojiKaze.Runtime",
+        "KojiKaze.Editor.Rig",
+        "Unity.2D.Animation.Runtime",
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

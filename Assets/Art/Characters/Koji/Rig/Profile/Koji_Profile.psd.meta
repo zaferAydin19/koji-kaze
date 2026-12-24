@@ -1,0 +1,2464 @@
+fileFormatVersion: 2
+guid: e3494b96ea8ad294b9c0910315b771b4
+importerOverride:
+  nativeImporterType: 2089858483
+  scriptedImporterType:
+    serializedVersion: 2
+    Hash: b10b55a1aa6a1aa32521bc0cab59632e
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 2
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 11500000, guid: b2a9591990af98743ba3ff7cf1000886, type: 3}
+  textureImporterSettings:
+    alphaSource: 1
+    mipMapMode: 0
+    enableMipMap: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+    convertToNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+    swizzle: 50462976
+    isReadable: 0
+    streamingMipmaps: 0
+    streamingMipmapsPriority: 0
+    vTOnly: 0
+    ignoreMipmapLimit: 0
+    nPOTScale: 1
+    sRGBTexture: 1
+    spriteMode: 2
+    spriteExtrude: 1
+    spriteMeshType: 1
+    alignment: 0
+    spritePivot: {x: 0.5, y: 0.5}
+    spritePixelsToUnits: 375
+    spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+    spriteGenerateFallbackPhysicsShape: 0
+    generateCubemap: 6
+    cubemapConvolution: 0
+    seamlessCubemap: 0
+    alphaIsTransparency: 1
+    spriteTessellationMethod: 0
+    spriteTessellationDetail: -1
+    spriteGeometrySubdivision: 0
+    textureType: 8
+    textureShape: 1
+    singleChannelComponent: 0
+    flipbookRows: 0
+    flipbookColumns: 0
+    ignorePngGamma: 0
+    cookieMode: 0
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 0
+    wrapV: 0
+    wrapW: 0
+    normalMap: 0
+    textureFormat: 0
+    maxTextureSize: 0
+    lightmap: 0
+    compressionQuality: 0
+    linearTexture: 0
+    grayScaleToAlpha: 0
+    rGBM: 0
+    cubemapConvolutionSteps: 0
+    cubemapConvolutionExponent: 0
+    maxTextureSizeSet: 0
+    compressionQualitySet: 0
+    textureFormatSet: 0
+    applyGammaDecoding: 0
+  singleSpriteImportData:
+  - name: 
+    originalName: 
+    pivot: {x: 0, y: 0}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    spriteID: 4be6a83a34f0b354186e0931d5e4d2b8
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 0, y: 0}
+    spritePosition: {x: 0, y: 0}
+  multiSpriteImportData: []
+  layeredSpriteImportData:
+  - name: Scarf_Wrap
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 281
+      y: 702
+      width: 149
+      height: 100
+    spriteID: 10000000000000000000000000000000
+    spriteBone:
+    - name: B_Spine
+      guid: f0a69113b4219322ce8e1c34cbd5961a
+      position: {x: 92, y: -10, z: 0}
+      rotation: {x: 0, y: 0, z: 0.72498786, w: 0.68876165}
+      length: 78.10249
+      parentId: -1
+      color:
+        serializedVersion: 2
+        rgba: 4293322470
+    spriteOutline: []
+    vertices:
+    - position: {x: 0, y: 0}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    - position: {x: 149, y: 0}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    - position: {x: 149, y: 100}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    - position: {x: 0, y: 100}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    spritePhysicsOutline: []
+    indices: 000000000100000002000000000000000200000003000000i
+    edges:
+    - {x: 0, y: 1}
+    - {x: 1, y: 2}
+    - {x: 2, y: 3}
+    - {x: 3, y: 0}
+    tessellationDetail: 0
+    uvTransform: {x: 281, y: 702}
+    spritePosition: {x: 330, y: 360}
+  - name: UpperArm_R
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 281
+      y: 810
+      width: 47
+      height: 67
+    spriteID: 560bf5cc000000000000000000000000
+    spriteBone:
+    - name: B_UpperArm_R
+      guid: f3fafcf0257ec3ca6e81d7e08359a070
+      position: {x: 23, y: 61, z: 0}
+      rotation: {x: 0, y: 0, z: -0.70710677, w: 0.70710677}
+      length: 53
+      parentId: -1
+      color:
+        serializedVersion: 2
+        rgba: 4294953040
+    spriteOutline: []
+    vertices:
+    - position: {x: 0, y: 0}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    - position: {x: 47, y: 0}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    - position: {x: 47, y: 67}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    - position: {x: 0, y: 67}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    spritePhysicsOutline: []
+    indices: 000000000100000002000000000000000200000003000000i
+    edges:
+    - {x: 0, y: 1}
+    - {x: 1, y: 2}
+    - {x: 2, y: 3}
+    - {x: 3, y: 0}
+    tessellationDetail: 0
+    uvTransform: {x: 281, y: 810}
+    spritePosition: {x: 401, y: 357}
+  - name: Forearm_R
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 433
+      y: 185
+      width: 65
+      height: 58
+    spriteID: af6e9df5000000000000000000000000
+    spriteBone:
+    - name: B_Forearm_R
+      guid: d40d3fddd6704e6483d5f7fb55a9aea6
+      position: {x: 8, y: 50, z: 0}
+      rotation: {x: 0, y: 0, z: -0.31622776, w: 0.9486833}
+      length: 55
+      parentId: -1
+      color:
+        serializedVersion: 2
+        rgba: 4294953040
+    spriteOutline: []
+    vertices:
+    - position: {x: 0, y: 0}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    - position: {x: 65, y: 0}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    - position: {x: 65, y: 58}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    - position: {x: 0, y: 58}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    spritePhysicsOutline: []
+    indices: 000000000100000002000000000000000200000003000000i
+    edges:
+    - {x: 0, y: 1}
+    - {x: 1, y: 2}
+    - {x: 2, y: 3}
+    - {x: 3, y: 0}
+    tessellationDetail: 0
+    uvTransform: {x: 433, y: 185}
+    spritePosition: {x: 416, y: 315}
+  - name: Hand_R
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 198
+      y: 724
+      width: 58
+      height: 52
+    spriteID: 61db271c000000000000000000000000
+    spriteBone:
+    - name: B_Hand_R
+      guid: 453483ef129396738d222d9f167d71e3
+      position: {x: 7, y: 43, z: 0}
+      rotation: {x: 0, y: 0, z: -0.29476488, w: 0.9555698}
+      length: 53.25411
+      parentId: -1
+      color:
+        serializedVersion: 2
+        rgba: 4294953040
+    spriteOutline: []
+    vertices:
+    - position: {x: 0, y: 0}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    - position: {x: 58, y: 0}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    - position: {x: 58, y: 52}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    - position: {x: 0, y: 52}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    spritePhysicsOutline: []
+    indices: 000000000100000002000000000000000200000003000000i
+    edges:
+    - {x: 0, y: 1}
+    - {x: 1, y: 2}
+    - {x: 2, y: 3}
+    - {x: 3, y: 0}
+    tessellationDetail: 0
+    uvTransform: {x: 198, y: 724}
+    spritePosition: {x: 461, y: 289}
+  - name: Headband
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 281
+      y: 477
+      width: 199
+      height: 98
+    spriteID: 682231f5000000000000000000000000
+    spriteBone:
+    - name: B_Head
+      guid: f2231f71acaa7ad8c93312c4ea8129e5
+      position: {x: 116, y: -52, z: 0}
+      rotation: {x: 0, y: 0, z: 0.70710677, w: 0.70710677}
+      length: 240
+      parentId: -1
+      color:
+        serializedVersion: 2
+        rgba: 4293322470
+    spriteOutline: []
+    vertices:
+    - position: {x: 0, y: 0}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    - position: {x: 199, y: 0}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    - position: {x: 199, y: 98}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    - position: {x: 0, y: 98}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    spritePhysicsOutline: []
+    indices: 000000000100000002000000000000000200000003000000i
+    edges:
+    - {x: 0, y: 1}
+    - {x: 1, y: 2}
+    - {x: 2, y: 3}
+    - {x: 3, y: 0}
+    tessellationDetail: 0
+    uvTransform: {x: 281, y: 477}
+    spritePosition: {x: 300, y: 512}
+  - name: Hair
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 4
+      width: 319
+      height: 269
+    spriteID: 33149033000000000000000000000000
+    spriteBone:
+    - name: B_Head
+      guid: f2231f71acaa7ad8c93312c4ea8129e5
+      position: {x: 203, y: 9, z: 0}
+      rotation: {x: 0, y: 0, z: 0.70710677, w: 0.70710677}
+      length: 240
+      parentId: -1
+      color:
+        serializedVersion: 2
+        rgba: 4293322470
+    spriteOutline: []
+    vertices:
+    - position: {x: 0, y: 0}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    - position: {x: 319, y: 0}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    - position: {x: 319, y: 269}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    - position: {x: 0, y: 269}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    spritePhysicsOutline: []
+    indices: 000000000100000002000000000000000200000003000000i
+    edges:
+    - {x: 0, y: 1}
+    - {x: 1, y: 2}
+    - {x: 2, y: 3}
+    - {x: 3, y: 0}
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 4}
+    spritePosition: {x: 213, y: 451}
+  - name: Head
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 541
+      width: 186
+      height: 236
+    spriteID: 0a1c986f000000000000000000000000
+    spriteBone:
+    - name: B_Head
+      guid: f2231f71acaa7ad8c93312c4ea8129e5
+      position: {x: 97, y: 67, z: 0}
+      rotation: {x: 0, y: 0, z: 0.70710677, w: 0.70710677}
+      length: 240
+      parentId: -1
+      color:
+        serializedVersion: 2
+        rgba: 4293322470
+    spriteOutline: []
+    vertices:
+    - position: {x: 0, y: 0}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    - position: {x: 186, y: 0}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    - position: {x: 186, y: 236}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    - position: {x: 0, y: 236}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    spritePhysicsOutline: []
+    indices: 000000000100000002000000000000000200000003000000i
+    edges:
+    - {x: 0, y: 1}
+    - {x: 1, y: 2}
+    - {x: 2, y: 3}
+    - {x: 3, y: 0}
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 541}
+    spritePosition: {x: 319, y: 393}
+  - name: Thigh_R
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 435
+      y: 583
+      width: 59
+      height: 109
+    spriteID: b846e99a000000000000000000000000
+    spriteBone:
+    - name: B_Thigh_R
+      guid: 029e71d4c8dd4aae0c4ef86efab3dfd3
+      position: {x: 29, y: 99, z: 0}
+      rotation: {x: 0, y: 0, z: -0.70710677, w: 0.70710677}
+      length: 75
+      parentId: -1
+      color:
+        serializedVersion: 2
+        rgba: 4294953040
+    spriteOutline: []
+    vertices:
+    - position: {x: 0, y: 0}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    - position: {x: 59, y: 0}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    - position: {x: 59, y: 109}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    - position: {x: 0, y: 109}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    spritePhysicsOutline: []
+    indices: 000000000100000002000000000000000200000003000000i
+    edges:
+    - {x: 0, y: 1}
+    - {x: 1, y: 2}
+    - {x: 2, y: 3}
+    - {x: 3, y: 0}
+    tessellationDetail: 0
+    uvTransform: {x: 434, y: 582}
+    spritePosition: {x: 401, y: 196}
+  - name: Shin_R
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 281
+      y: 885
+      width: 41
+      height: 76
+    spriteID: 63ae1c51000000000000000000000000
+    spriteBone:
+    - name: B_Shin_R
+      guid: 1d3ed8b518a2b9ee36c10dd0d0b65a32
+      position: {x: 20, y: 71, z: 0}
+      rotation: {x: 0, y: 0, z: -0.70710677, w: 0.70710677}
+      length: 71
+      parentId: -1
+      color:
+        serializedVersion: 2
+        rgba: 4294953040
+    spriteOutline: []
+    vertices:
+    - position: {x: 0, y: 0}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    - position: {x: 41, y: 0}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    - position: {x: 41, y: 76}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    - position: {x: 0, y: 76}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    spritePhysicsOutline: []
+    indices: 000000000100000002000000000000000200000003000000i
+    edges:
+    - {x: 0, y: 1}
+    - {x: 1, y: 2}
+    - {x: 2, y: 3}
+    - {x: 3, y: 0}
+    tessellationDetail: 0
+    uvTransform: {x: 281, y: 885}
+    spritePosition: {x: 410, y: 149}
+  - name: Foot_R
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 964
+      width: 95
+      height: 53
+    spriteID: 09100e12000000000000000000000000
+    spriteBone:
+    - name: B_Foot_R
+      guid: 6c6613b3f058b3520fdd0e9d396208f2
+      position: {x: 22, y: 53, z: 0}
+      rotation: {x: 0, y: 0, z: -0.2776707, w: 0.9606763}
+      length: 76.8505
+      parentId: -1
+      color:
+        serializedVersion: 2
+        rgba: 4294953040
+    spriteOutline: []
+    vertices:
+    - position: {x: 0, y: 0}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    - position: {x: 95, y: 0}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    - position: {x: 95, y: 53}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    - position: {x: 0, y: 53}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    spritePhysicsOutline: []
+    indices: 000000000100000002000000000000000200000003000000i
+    edges:
+    - {x: 0, y: 1}
+    - {x: 1, y: 2}
+    - {x: 2, y: 3}
+    - {x: 3, y: 0}
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 964}
+    spritePosition: {x: 408, y: 96}
+  - name: Belt
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 281
+      y: 583
+      width: 146
+      height: 111
+    spriteID: fa6721cc000000000000000000000000
+    spriteBone:
+    - name: B_Hips
+      guid: 664c43f0a14c5ada958965028df98720
+      position: {x: 98, y: 46, z: 0}
+      rotation: {x: 0, y: 0, z: 0.7425965, w: 0.66973907}
+      length: 58.30952
+      parentId: -1
+      color:
+        serializedVersion: 2
+        rgba: 4293322470
+    spriteOutline: []
+    vertices:
+    - position: {x: 0, y: 0}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    - position: {x: 146, y: 0}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    - position: {x: 146, y: 111}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    - position: {x: 0, y: 111}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    spritePhysicsOutline: []
+    indices: 000000000100000002000000000000000200000003000000i
+    edges:
+    - {x: 0, y: 1}
+    - {x: 1, y: 2}
+    - {x: 2, y: 3}
+    - {x: 3, y: 0}
+    tessellationDetail: 0
+    uvTransform: {x: 281, y: 583}
+    spritePosition: {x: 330, y: 246}
+  - name: Torso
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 331
+      y: 4
+      width: 155
+      height: 173
+    spriteID: a6eafe40000000000000000000000000
+    spriteBone:
+    - name: B_Spine
+      guid: f0a69113b4219322ce8e1c34cbd5961a
+      position: {x: 92, y: 83, z: 0}
+      rotation: {x: 0, y: 0, z: 0.72498786, w: 0.68876165}
+      length: 78.10249
+      parentId: -1
+      color:
+        serializedVersion: 2
+        rgba: 4293322470
+    spriteOutline: []
+    vertices:
+    - position: {x: 0, y: 0}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    - position: {x: 155, y: 0}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    - position: {x: 155, y: 173}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    - position: {x: 0, y: 173}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    spritePhysicsOutline: []
+    indices: 000000000100000002000000000000000200000003000000i
+    edges:
+    - {x: 0, y: 1}
+    - {x: 1, y: 2}
+    - {x: 2, y: 3}
+    - {x: 3, y: 0}
+    tessellationDetail: 0
+    uvTransform: {x: 331, y: 4}
+    spritePosition: {x: 330, y: 267}
+  - name: Hair_Back
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 281
+      width: 269
+      height: 252
+    spriteID: 5ad66e24000000000000000000000000
+    spriteBone:
+    - name: B_Head
+      guid: f2231f71acaa7ad8c93312c4ea8129e5
+      position: {x: 194, y: 14, z: 0}
+      rotation: {x: 0, y: 0, z: 0.70710677, w: 0.70710677}
+      length: 240
+      parentId: -1
+      color:
+        serializedVersion: 2
+        rgba: 4293322470
+    spriteOutline: []
+    vertices:
+    - position: {x: 0, y: 0}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    - position: {x: 269, y: 0}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    - position: {x: 269, y: 252}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    - position: {x: 0, y: 252}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    spritePhysicsOutline: []
+    indices: 000000000100000002000000000000000200000003000000i
+    edges:
+    - {x: 0, y: 1}
+    - {x: 1, y: 2}
+    - {x: 2, y: 3}
+    - {x: 3, y: 0}
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 281}
+    spritePosition: {x: 222, y: 446}
+  - name: Scabbard
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 281
+      y: 281
+      width: 190
+      height: 188
+    spriteID: c289799e000000000000000000000000
+    spriteBone:
+    - name: B_Scabbard
+      guid: 6036012a6b9a3324895502492e82766d
+      position: {x: 175, y: 177, z: 0}
+      rotation: {x: 0, y: 0, z: -0.92090875, w: 0.3897783}
+      length: 229.8369
+      parentId: -1
+      color:
+        serializedVersion: 2
+        rgba: 4293322470
+    spriteOutline: []
+    vertices:
+    - position: {x: 0, y: 0}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    - position: {x: 190, y: 0}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    - position: {x: 190, y: 188}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    - position: {x: 0, y: 188}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    spritePhysicsOutline: []
+    indices: 000000000100000002000000000000000200000003000000i
+    edges:
+    - {x: 0, y: 1}
+    - {x: 1, y: 2}
+    - {x: 2, y: 3}
+    - {x: 3, y: 0}
+    tessellationDetail: 0
+    uvTransform: {x: 281, y: 281}
+    spritePosition: {x: 245, y: 248}
+  - name: Thigh_L
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 198
+      y: 541
+      width: 58
+      height: 109
+    spriteID: 5a46e99a000000000000000000000000
+    spriteBone:
+    - name: B_Thigh_L
+      guid: 4ee55bd1aae778be77dd76a1810977cb
+      position: {x: 29, y: 101, z: 0}
+      rotation: {x: 0, y: 0, z: -0.70710677, w: 0.70710677}
+      length: 77
+      parentId: -1
+      color:
+        serializedVersion: 2
+        rgba: 4288699135
+    spriteOutline: []
+    vertices:
+    - position: {x: 0, y: 0}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    - position: {x: 58, y: 0}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    - position: {x: 58, y: 109}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    - position: {x: 0, y: 109}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    spritePhysicsOutline: []
+    indices: 000000000100000002000000000000000200000003000000i
+    edges:
+    - {x: 0, y: 1}
+    - {x: 1, y: 2}
+    - {x: 2, y: 3}
+    - {x: 3, y: 0}
+    tessellationDetail: 0
+    uvTransform: {x: 198, y: 541}
+    spritePosition: {x: 351, y: 191}
+  - name: Shin_L
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 336
+      y: 810
+      width: 41
+      height: 69
+    spriteID: c63d01b5000000000000000000000000
+    spriteBone:
+    - name: B_Shin_L
+      guid: 77c1a186f944535801c3cc964d873d41
+      position: {x: 20, y: 63, z: 0}
+      rotation: {x: 0, y: 0, z: -0.70710677, w: 0.70710677}
+      length: 63
+      parentId: -1
+      color:
+        serializedVersion: 2
+        rgba: 4288699135
+    spriteOutline: []
+    vertices:
+    - position: {x: 0, y: 0}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    - position: {x: 41, y: 0}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    - position: {x: 41, y: 69}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    - position: {x: 0, y: 69}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    spritePhysicsOutline: []
+    indices: 000000000100000002000000000000000200000003000000i
+    edges:
+    - {x: 0, y: 1}
+    - {x: 1, y: 2}
+    - {x: 2, y: 3}
+    - {x: 3, y: 0}
+    tessellationDetail: 0
+    uvTransform: {x: 336, y: 810}
+    spritePosition: {x: 360, y: 152}
+  - name: Foot_L
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 331
+      y: 185
+      width: 94
+      height: 56
+    spriteID: ee543f15000000000000000000000000
+    spriteBone:
+    - name: B_Foot_L
+      guid: 41bf398f82c26462bfcee1106d488ceb
+      position: {x: 21, y: 56, z: 0}
+      rotation: {x: 0, y: 0, z: -0.28291637, w: 0.9591446}
+      length: 77.388626
+      parentId: -1
+      color:
+        serializedVersion: 2
+        rgba: 4288699135
+    spriteOutline: []
+    vertices:
+    - position: {x: 0, y: 0}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    - position: {x: 94, y: 0}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    - position: {x: 94, y: 56}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    - position: {x: 0, y: 56}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    spritePhysicsOutline: []
+    indices: 000000000100000002000000000000000200000003000000i
+    edges:
+    - {x: 0, y: 1}
+    - {x: 1, y: 2}
+    - {x: 2, y: 3}
+    - {x: 3, y: 0}
+    tessellationDetail: 0
+    uvTransform: {x: 331, y: 185}
+    spritePosition: {x: 359, y: 96}
+  - name: UpperArm_L
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 336
+      y: 887
+      width: 40
+      height: 67
+    spriteID: f27c0178000000000000000000000000
+    spriteBone:
+    - name: B_UpperArm_L
+      guid: a96b31c3bdd8d99623305ac327e665d5
+      position: {x: 20, y: 61, z: 0}
+      rotation: {x: 0, y: 0, z: -0.70710677, w: 0.70710677}
+      length: 54
+      parentId: -1
+      color:
+        serializedVersion: 2
+        rgba: 4288699135
+    spriteOutline: []
+    vertices:
+    - position: {x: 0, y: 0}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    - position: {x: 40, y: 0}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    - position: {x: 40, y: 67}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    - position: {x: 0, y: 67}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    spritePhysicsOutline: []
+    indices: 000000000100000002000000000000000200000003000000i
+    edges:
+    - {x: 0, y: 1}
+    - {x: 1, y: 2}
+    - {x: 2, y: 3}
+    - {x: 3, y: 0}
+    tessellationDetail: 0
+    uvTransform: {x: 336, y: 886}
+    spritePosition: {x: 346, y: 357}
+  - name: Forearm_L
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 198
+      y: 658
+      width: 58
+      height: 58
+    spriteID: cf6e9df5000000000000000000000000
+    spriteBone:
+    - name: B_Forearm_L
+      guid: 1534fb23fe101c7fbcbb1f619315d6d5
+      position: {x: 8, y: 51, z: 0}
+      rotation: {x: 0, y: 0, z: -0.35690245, w: 0.93414164}
+      length: 50.990196
+      parentId: -1
+      color:
+        serializedVersion: 2
+        rgba: 4288699135
+    spriteOutline: []
+    vertices:
+    - position: {x: 0, y: 0}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    - position: {x: 58, y: 0}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    - position: {x: 58, y: 58}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    - position: {x: 0, y: 58}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    spritePhysicsOutline: []
+    indices: 000000000100000002000000000000000200000003000000i
+    edges:
+    - {x: 0, y: 1}
+    - {x: 1, y: 2}
+    - {x: 2, y: 3}
+    - {x: 3, y: 0}
+    tessellationDetail: 0
+    uvTransform: {x: 198, y: 658}
+    spritePosition: {x: 358, y: 313}
+  - name: Hand_L
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 107
+      y: 964
+      width: 55
+      height: 52
+    spriteID: 8b87f519000000000000000000000000
+    spriteBone:
+    - name: B_Hand_L
+      guid: 648686ac42ee971167d55ec846c9bb3f
+      position: {x: 5, y: 47, z: 0}
+      rotation: {x: 0, y: 0, z: -0.31981894, w: 0.94747865}
+      length: 52.801514
+      parentId: -1
+      color:
+        serializedVersion: 2
+        rgba: 4288699135
+    spriteOutline: []
+    vertices:
+    - position: {x: 0, y: 0}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    - position: {x: 55, y: 0}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    - position: {x: 55, y: 52}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    - position: {x: 0, y: 52}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    spritePhysicsOutline: []
+    indices: 000000000100000002000000000000000200000003000000i
+    edges:
+    - {x: 0, y: 1}
+    - {x: 1, y: 2}
+    - {x: 2, y: 3}
+    - {x: 3, y: 0}
+    tessellationDetail: 0
+    uvTransform: {x: 107, y: 964}
+    spritePosition: {x: 399, y: 283}
+  - name: BandTails
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 785
+      width: 248
+      height: 171
+    spriteID: 9cb56824000000000000000000000000
+    spriteBone:
+    - name: B_BandTail_U_1
+      guid: e43c46820bf3e1f8b98711cdaa309b37
+      position: {x: 230, y: 143, z: 0}
+      rotation: {x: 0, y: 0, z: 0.9974842, w: 0.07088893}
+      length: 70.71068
+      parentId: -1
+      color:
+        serializedVersion: 2
+        rgba: 4278226175
+    spriteOutline: []
+    vertices:
+    - position: {x: 0, y: 0}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    - position: {x: 248, y: 0}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    - position: {x: 248, y: 171}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    - position: {x: 0, y: 171}
+      boneWeight:
+        weight0: 1
+        weight1: 0
+        weight2: 0
+        weight3: 0
+        boneIndex0: 0
+        boneIndex1: 0
+        boneIndex2: 0
+        boneIndex3: 0
+    spritePhysicsOutline: []
+    indices: 000000000100000002000000000000000200000003000000i
+    edges:
+    - {x: 0, y: 1}
+    - {x: 1, y: 2}
+    - {x: 2, y: 3}
+    - {x: 3, y: 0}
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 785}
+    spritePosition: {x: 70, y: 382}
+  spriteImportData: []
+  rigSpriteImportData: []
+  sharedRigSpriteImportData: []
+  mosaicSpriteImportData: []
+  sharedRigCharacterData:
+    bones: []
+    parts: []
+    dimension: {x: 0, y: 0}
+    characterGroups: []
+    pivot: {x: 0, y: 0}
+    boneReadOnly: 0
+  characterData:
+    bones:
+    - name: B_Root
+      guid: 1239ee0931e4a13a42c2f0686c5d1cba
+      position: {x: 430, y: 96, z: 0}
+      rotation: {x: 0, y: 0, z: 0.70710677, w: 0.70710677}
+      length: 104
+      parentId: -1
+      color:
+        serializedVersion: 2
+        rgba: 4293322470
+    - name: B_Spin
+      guid: dc943a2caabaae620313eeeeb2fb8d19
+      position: {x: 103.99999, y: 0.000006198883, z: 0}
+      rotation: {x: 0, y: 0, z: 0.010867692, w: 0.99994093}
+      length: 92.021736
+      parentId: 0
+      color:
+        serializedVersion: 2
+        rgba: 4293322470
+    - name: B_Hips
+      guid: 664c43f0a14c5ada958965028df98720
+      position: {x: 92.021736, y: -0.0000113248825, z: 0}
+      rotation: {x: 0, y: 0, z: 0.040661685, w: 0.999173}
+      length: 58.30952
+      parentId: 1
+      color:
+        serializedVersion: 2
+        rgba: 4293322470
+    - name: B_Spine
+      guid: f0a69113b4219322ce8e1c34cbd5961a
+      position: {x: 58.30952, y: -0.000002503395, z: 0}
+      rotation: {x: 0, y: 0, z: -0.0259193, w: 0.99966407}
+      length: 78.10249
+      parentId: 2
+      color:
+        serializedVersion: 2
+        rgba: 4293322470
+    - name: B_Neck
+      guid: 272d359431344cfa16278d87961d1bd3
+      position: {x: 78.1025, y: -0.0000047683716, z: 0}
+      rotation: {x: 0, y: 0, z: 0.005590781, w: 0.9999844}
+      length: 32.06244
+      parentId: 3
+      color:
+        serializedVersion: 2
+        rgba: 4293322470
+    - name: B_Head
+      guid: f2231f71acaa7ad8c93312c4ea8129e5
+      position: {x: 32.06244, y: -0.00000011920929, z: 0}
+      rotation: {x: 0, y: 0, z: -0.031204347, w: 0.99951303}
+      length: 240
+      parentId: 4
+      color:
+        serializedVersion: 2
+        rgba: 4293322470
+    - name: B_Hair_1
+      guid: 4c609c6ccb54555012c17a78d3e104cb
+      position: {x: 159.99998, y: 86.00001, z: 0}
+      rotation: {x: 0, y: 0, z: 0.550491, w: 0.83484113}
+      length: 76.15773
+      parentId: 5
+      color:
+        serializedVersion: 2
+        rgba: 4294932620
+    - name: B_Hair_2
+      guid: 48409448968c93f47695858a5936aabb
+      position: {x: 76.15773, y: 0.000006854534, z: 0}
+      rotation: {x: 0, y: 0, z: 0.11958461, w: 0.992824}
+      length: 60.827625
+      parentId: 6
+      color:
+        serializedVersion: 2
+        rgba: 4294932620
+    - name: B_Hair_3
+      guid: 7b080193f5747249113b6d2814dbcab3
+      position: {x: 60.82762, y: 0.000013411045, z: 0}
+      rotation: {x: 0, y: 0, z: 0.032734275, w: 0.9994641}
+      length: 50.24938
+      parentId: 7
+      color:
+        serializedVersion: 2
+        rgba: 4294932620
+    - name: B_Hair_Front
+      guid: 4e7c860933028ce3b8d7135981db5eb0
+      position: {x: 120, y: -63.99999, z: 0}
+      rotation: {x: 0, y: 0, z: -0.9903343, w: 0.13870123}
+      length: 72.8011
+      parentId: 5
+      color:
+        serializedVersion: 2
+        rgba: 4294932620
+    - name: B_BandTail_U_1
+      guid: e43c46820bf3e1f8b98711cdaa309b37
+      position: {x: 64.99999, y: 116, z: 0}
+      rotation: {x: 0, y: 0, z: 0.6552018, w: 0.7554539}
+      length: 70.71068
+      parentId: 5
+      color:
+        serializedVersion: 2
+        rgba: 4278226175
+    - name: B_BandTail_U_2
+      guid: ed85aba36c88c1f0c189f8c43a226c2d
+      position: {x: 70.71067, y: -0.000012814999, z: 0}
+      rotation: {x: 0, y: 0, z: 0.070888974, w: 0.9974842}
+      length: 70
+      parentId: 10
+      color:
+        serializedVersion: 2
+        rgba: 4278226175
+    - name: B_BandTail_U_3
+      guid: 5096886666220f0cc6e56cecca6a4314
+      position: {x: 70, y: -0.000006119594, z: 0}
+      rotation: {x: 0, y: -0, z: -0.070888884, w: -0.9974842}
+      length: 70.71068
+      parentId: 11
+      color:
+        serializedVersion: 2
+        rgba: 4278226175
+    - name: B_BandTail_L_1
+      guid: 5a57ebf03aaa183e34c3efbce9e405a5
+      position: {x: 49.99999, y: 115.99999, z: 0}
+      rotation: {x: 0, y: 0, z: -0.8816746, w: -0.47185794}
+      length: 72.11102
+      parentId: 5
+      color:
+        serializedVersion: 2
+        rgba: 4278226175
+    - name: B_BandTail_L_2
+      guid: 522ca8a9dba3ba22f124e6c1dc04ebef
+      position: {x: 72.11103, y: 0.0000011920929, z: 0}
+      rotation: {x: 0, y: 0, z: -0.03442154, w: 0.9994074}
+      length: 80.622574
+      parentId: 13
+      color:
+        serializedVersion: 2
+        rgba: 4278226175
+    - name: B_BandTail_L_3
+      guid: 3afd3ca72431d0f0a1022518f68bca04
+      position: {x: 80.62258, y: 0.000020861626, z: 0}
+      rotation: {x: 0, y: 0, z: -0.02774563, w: 0.999615}
+      length: 78.26238
+      parentId: 14
+      color:
+        serializedVersion: 2
+        rgba: 4278226175
+    - name: B_Scarf_1
+      guid: 9a368673d58a90cdcfc30e676a43fe9d
+      position: {x: 84.3507, y: 82.78864, z: 0}
+      rotation: {x: 0, y: 0, z: -0.7277998, w: -0.6857897}
+      length: 45.276924
+      parentId: 3
+      color:
+        serializedVersion: 2
+        rgba: 4278226175
+    - name: B_Scarf_2
+      guid: 19f41e92dcd0bff31c882652580e6897
+      position: {x: 45.276924, y: 0.000004172325, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      length: 45.276924
+      parentId: 16
+      color:
+        serializedVersion: 2
+        rgba: 4278226175
+    - name: B_Scarf_3
+      guid: 63402941c4bf263aecabd671085f598c
+      position: {x: 45.276924, y: 0.000004172325, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      length: 45.276924
+      parentId: 17
+      color:
+        serializedVersion: 2
+        rgba: 4278226175
+    - name: B_Scarf_4
+      guid: 950884ccbdce2026cc57be7f4644b9ae
+      position: {x: 45.276924, y: 0.000004172325, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      length: 45.276924
+      parentId: 18
+      color:
+        serializedVersion: 2
+        rgba: 4278226175
+    - name: B_Scarf_5
+      guid: 0039d38dfc405b1850ca9eb33b2d32c7
+      position: {x: 45.276924, y: 0.000004172325, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      length: 45.276924
+      parentId: 19
+      color:
+        serializedVersion: 2
+        rgba: 4278226175
+    - name: B_Scarf_6
+      guid: 6818599839a4aace6ecc97cc0f61bec7
+      position: {x: 45.276924, y: 0.000004172325, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      length: 45.276924
+      parentId: 20
+      color:
+        serializedVersion: 2
+        rgba: 4278226175
+    - name: B_Scabbard
+      guid: 6036012a6b9a3324895502492e82766d
+      position: {x: 75.004005, y: -1.8437357, z: 0}
+      rotation: {x: 0, y: 0, z: -0.91687113, w: -0.39918333}
+      length: 229.8369
+      parentId: 3
+      color:
+        serializedVersion: 2
+        rgba: 4293322470
+    - name: B_UpperArm_R
+      guid: f3fafcf0257ec3ca6e81d7e08359a070
+      position: {x: 67.808334, y: -5.479983, z: 0}
+      rotation: {x: 0, y: 0, z: -0.9996719, w: -0.0256158}
+      length: 53
+      parentId: 3
+      color:
+        serializedVersion: 2
+        rgba: 4294953040
+    - name: B_Forearm_R
+      guid: d40d3fddd6704e6483d5f7fb55a9aea6
+      position: {x: 52.999996, y: -0.0000031590462, z: 0}
+      rotation: {x: 0, y: 0, z: 0.44721362, w: 0.8944272}
+      length: 55
+      parentId: 23
+      color:
+        serializedVersion: 2
+        rgba: 4294953040
+    - name: B_Hand_R
+      guid: 453483ef129396738d222d9f167d71e3
+      position: {x: 55, y: 0.0000011473894, z: 0}
+      rotation: {x: 0, y: 0, z: 0.02253918, w: 0.99974597}
+      length: 53.25411
+      parentId: 24
+      color:
+        serializedVersion: 2
+        rgba: 4294953040
+    - name: B_UpperArm_L
+      guid: a96b31c3bdd8d99623305ac327e665d5
+      position: {x: 70.77879, y: 52.4439, z: 0}
+      rotation: {x: 0, y: 0, z: -0.9996719, w: -0.0256158}
+      length: 54
+      parentId: 3
+      color:
+        serializedVersion: 2
+        rgba: 4288699135
+    - name: B_Forearm_L
+      guid: 1534fb23fe101c7fbcbb1f619315d6d5
+      position: {x: 53.999996, y: -0.0000032186508, z: 0}
+      rotation: {x: 0, y: 0, z: 0.40816975, w: 0.912906}
+      length: 50.990196
+      parentId: 26
+      color:
+        serializedVersion: 2
+        rgba: 4288699135
+    - name: B_Hand_L
+      guid: 648686ac42ee971167d55ec846c9bb3f
+      position: {x: 50.990196, y: 0.0000023841858, z: 0}
+      rotation: {x: 0, y: 0, z: 0.039401263, w: 0.9992234}
+      length: 52.801514
+      parentId: 27
+      color:
+        serializedVersion: 2
+        rgba: 4288699135
+    - name: B_Thigh_R
+      guid: 029e71d4c8dd4aae0c4ef86efab3dfd3
+      position: {x: 2.778277, y: -2.2980812, z: 0}
+      rotation: {x: 0, y: 0, z: -0.99867207, w: -0.05151799}
+      length: 75
+      parentId: 2
+      color:
+        serializedVersion: 2
+        rgba: 4294953040
+    - name: B_Shin_R
+      guid: 1d3ed8b518a2b9ee36c10dd0d0b65a32
+      position: {x: 74.99999, y: -0.0000044703484, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 0.99999994}
+      length: 71
+      parentId: 29
+      color:
+        serializedVersion: 2
+        rgba: 4294953040
+    - name: B_Foot_R
+      guid: 6c6613b3f058b3520fdd0e9d396208f2
+      position: {x: 70.99999, y: -0.00000423193, z: 0}
+      rotation: {x: 0, y: 0, z: 0.48295787, w: 0.87564355}
+      length: 76.8505
+      parentId: 30
+      color:
+        serializedVersion: 2
+        rgba: 4294953040
+    - name: B_Thigh_L
+      guid: 4ee55bd1aae778be77dd76a1810977cb
+      position: {x: 4.9391613, y: 47.745205, z: 0}
+      rotation: {x: 0, y: 0, z: -0.99867207, w: -0.05151799}
+      length: 77
+      parentId: 2
+      color:
+        serializedVersion: 2
+        rgba: 4288699135
+    - name: B_Shin_L
+      guid: 77c1a186f944535801c3cc964d873d41
+      position: {x: 76.99999, y: -0.0000045895576, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 0.99999994}
+      length: 63
+      parentId: 32
+      color:
+        serializedVersion: 2
+        rgba: 4288699135
+    - name: B_Foot_L
+      guid: 41bf398f82c26462bfcee1106d488ceb
+      position: {x: 62.999996, y: -0.0000037550926, z: 0}
+      rotation: {x: 0, y: 0, z: 0.47816557, w: 0.87826973}
+      length: 77.388626
+      parentId: 33
+      color:
+        serializedVersion: 2
+        rgba: 4288699135
+    parts:
+    - spritePosition:
+        x: 330
+        y: 360
+        width: 149
+        height: 100
+      spriteId: 10000000000000000000000000000000
+      bones: 03000000i
+      parentGroup: -1
+      order: 0
+    - spritePosition:
+        x: 401
+        y: 357
+        width: 47
+        height: 67
+      spriteId: 560bf5cc000000000000000000000000
+      bones: 17000000i
+      parentGroup: -1
+      order: 1
+    - spritePosition:
+        x: 416
+        y: 315
+        width: 65
+        height: 58
+      spriteId: af6e9df5000000000000000000000000
+      bones: 18000000i
+      parentGroup: -1
+      order: 2
+    - spritePosition:
+        x: 461
+        y: 289
+        width: 58
+        height: 52
+      spriteId: 61db271c000000000000000000000000
+      bones: 19000000i
+      parentGroup: -1
+      order: 3
+    - spritePosition:
+        x: 300
+        y: 512
+        width: 199
+        height: 98
+      spriteId: 682231f5000000000000000000000000
+      bones: 05000000i
+      parentGroup: -1
+      order: 4
+    - spritePosition:
+        x: 213
+        y: 451
+        width: 319
+        height: 269
+      spriteId: 33149033000000000000000000000000
+      bones: 05000000i
+      parentGroup: -1
+      order: 5
+    - spritePosition:
+        x: 319
+        y: 393
+        width: 186
+        height: 236
+      spriteId: 0a1c986f000000000000000000000000
+      bones: 05000000i
+      parentGroup: -1
+      order: 6
+    - spritePosition:
+        x: 401
+        y: 196
+        width: 59
+        height: 109
+      spriteId: b846e99a000000000000000000000000
+      bones: 1d000000i
+      parentGroup: -1
+      order: 7
+    - spritePosition:
+        x: 410
+        y: 149
+        width: 41
+        height: 76
+      spriteId: 63ae1c51000000000000000000000000
+      bones: 1e000000i
+      parentGroup: -1
+      order: 8
+    - spritePosition:
+        x: 408
+        y: 96
+        width: 95
+        height: 53
+      spriteId: 09100e12000000000000000000000000
+      bones: 1f000000i
+      parentGroup: -1
+      order: 9
+    - spritePosition:
+        x: 330
+        y: 246
+        width: 146
+        height: 111
+      spriteId: fa6721cc000000000000000000000000
+      bones: 02000000i
+      parentGroup: -1
+      order: 10
+    - spritePosition:
+        x: 330
+        y: 267
+        width: 155
+        height: 173
+      spriteId: a6eafe40000000000000000000000000
+      bones: 03000000i
+      parentGroup: -1
+      order: 11
+    - spritePosition:
+        x: 222
+        y: 446
+        width: 269
+        height: 252
+      spriteId: 5ad66e24000000000000000000000000
+      bones: 05000000i
+      parentGroup: -1
+      order: 12
+    - spritePosition:
+        x: 245
+        y: 248
+        width: 190
+        height: 188
+      spriteId: c289799e000000000000000000000000
+      bones: 16000000i
+      parentGroup: -1
+      order: 13
+    - spritePosition:
+        x: 351
+        y: 191
+        width: 58
+        height: 109
+      spriteId: 5a46e99a000000000000000000000000
+      bones: 20000000i
+      parentGroup: -1
+      order: 14
+    - spritePosition:
+        x: 360
+        y: 152
+        width: 41
+        height: 69
+      spriteId: c63d01b5000000000000000000000000
+      bones: 21000000i
+      parentGroup: -1
+      order: 15
+    - spritePosition:
+        x: 359
+        y: 96
+        width: 94
+        height: 56
+      spriteId: ee543f15000000000000000000000000
+      bones: 22000000i
+      parentGroup: -1
+      order: 16
+    - spritePosition:
+        x: 346
+        y: 357
+        width: 40
+        height: 67
+      spriteId: f27c0178000000000000000000000000
+      bones: 1a000000i
+      parentGroup: -1
+      order: 17
+    - spritePosition:
+        x: 358
+        y: 313
+        width: 58
+        height: 58
+      spriteId: cf6e9df5000000000000000000000000
+      bones: 1b000000i
+      parentGroup: -1
+      order: 18
+    - spritePosition:
+        x: 399
+        y: 283
+        width: 55
+        height: 52
+      spriteId: 8b87f519000000000000000000000000
+      bones: 1c000000i
+      parentGroup: -1
+      order: 19
+    - spritePosition:
+        x: 70
+        y: 382
+        width: 248
+        height: 171
+      spriteId: 9cb56824000000000000000000000000
+      bones: 0a000000i
+      parentGroup: -1
+      order: 20
+    dimension: {x: 700, y: 760}
+    characterGroups: []
+    pivot: {x: 0.6142857, y: 0.12631579}
+    boneReadOnly: 0
+  platformSettings:
+  - name: DefaultTexturePlatform
+    overridden: 0
+    ignorePlatformSupport: 0
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    androidETC2FallbackOverride: 0
+  mosaicLayers: 1
+  characterMode: 1
+  documentPivot: {x: 0.6142857, y: 0.12631579}
+  documentAlignment: 9
+  importHiddenLayers: 0
+  layerMappingOption: 2
+  generatePhysicsShape: 0
+  paperDollMode: 0
+  keepDupilcateSpriteName: 1
+  generateTileAssets: 0
+  tilePaletteCellLayout: 0
+  tilePaletteHexagonLayout: 0
+  tilePaletteCellSize: {x: 1, y: 1, z: 0}
+  tilePaletteCellSizing: 0
+  transparencySortMode: 0
+  transparencySortAxis: {x: 0, y: 0, z: 1}
+  tileTemplate: {instanceID: 0}
+  padding: 4
+  spriteSizeExpand: 0
+  skeletonAssetReferenceID: 
+  pipeline: {instanceID: 0}
+  pipelineVersion: 
+  spriteCategoryList:
+    categories: []
+  spritePackingTag: 
+  resliceFromLayer: 0
+  pSDLayerImportSetting: []
+  psdLayers:
+  - name: Scarf_Wrap
+    spriteName: Scarf_Wrap
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 10000000000000000000000000000000
+    layerID: 0
+    mosaicPosition: {x: 281, y: 702}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: UpperArm_R
+    spriteName: UpperArm_R
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 560bf5cc000000000000000000000000
+    layerID: -866144155
+    mosaicPosition: {x: 281, y: 810}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Forearm_R
+    spriteName: Forearm_R
+    isGroup: 0
+    parentIndex: -1
+    spriteID: af6e9df5000000000000000000000000
+    layerID: 1608115961
+    mosaicPosition: {x: 433, y: 185}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Hand_R
+    spriteName: Hand_R
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 61db271c000000000000000000000000
+    layerID: -1049445098
+    mosaicPosition: {x: 198, y: 724}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Headband
+    spriteName: Headband
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 682231f5000000000000000000000000
+    layerID: 1595089541
+    mosaicPosition: {x: 281, y: 477}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Hair
+    spriteName: Hair
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 33149033000000000000000000000000
+    layerID: 856244530
+    mosaicPosition: {x: 4, y: 4}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Head
+    spriteName: Head
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 0a1c986f000000000000000000000000
+    layerID: -158744160
+    mosaicPosition: {x: 4, y: 541}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Thigh_R
+    spriteName: Thigh_R
+    isGroup: 0
+    parentIndex: -1
+    spriteID: b846e99a000000000000000000000000
+    layerID: -1449237365
+    mosaicPosition: {x: 435, y: 583}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Shin_R
+    spriteName: Shin_R
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 63ae1c51000000000000000000000000
+    layerID: 365029941
+    mosaicPosition: {x: 281, y: 885}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Foot_R
+    spriteName: Foot_R
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 09100e12000000000000000000000000
+    layerID: 568328591
+    mosaicPosition: {x: 4, y: 964}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Belt
+    spriteName: Belt
+    isGroup: 0
+    parentIndex: -1
+    spriteID: fa6721cc000000000000000000000000
+    layerID: -871205201
+    mosaicPosition: {x: 281, y: 583}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Torso
+    spriteName: Torso
+    isGroup: 0
+    parentIndex: -1
+    spriteID: a6eafe40000000000000000000000000
+    layerID: 82816617
+    mosaicPosition: {x: 331, y: 4}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Hair_Back
+    spriteName: Hair_Back
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 5ad66e24000000000000000000000000
+    layerID: 1122397604
+    mosaicPosition: {x: 4, y: 281}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Scabbard
+    spriteName: Scabbard
+    isGroup: 0
+    parentIndex: -1
+    spriteID: c289799e000000000000000000000000
+    layerID: -375941076
+    mosaicPosition: {x: 281, y: 281}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Thigh_L
+    spriteName: Thigh_L
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 5a46e99a000000000000000000000000
+    layerID: -1449237339
+    mosaicPosition: {x: 198, y: 541}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Shin_L
+    spriteName: Shin_L
+    isGroup: 0
+    parentIndex: -1
+    spriteID: c63d01b5000000000000000000000000
+    layerID: 1527829355
+    mosaicPosition: {x: 336, y: 810}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Foot_L
+    spriteName: Foot_L
+    isGroup: 0
+    parentIndex: -1
+    spriteID: ee543f15000000000000000000000000
+    layerID: 1374897645
+    mosaicPosition: {x: 331, y: 185}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: UpperArm_L
+    spriteName: UpperArm_L
+    isGroup: 0
+    parentIndex: -1
+    spriteID: f27c0178000000000000000000000000
+    layerID: -2028943569
+    mosaicPosition: {x: 336, y: 887}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Forearm_L
+    spriteName: Forearm_L
+    isGroup: 0
+    parentIndex: -1
+    spriteID: cf6e9df5000000000000000000000000
+    layerID: 1608115963
+    mosaicPosition: {x: 198, y: 658}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Hand_L
+    spriteName: Hand_L
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 8b87f519000000000000000000000000
+    layerID: -1856014152
+    mosaicPosition: {x: 107, y: 964}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: BandTails
+    spriteName: BandTails
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 9cb56824000000000000000000000000
+    layerID: 1116101576
+    mosaicPosition: {x: 4, y: 785}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  mosaicPSDLayers: []
+  rigPSDLayers: []
+  sharedRigPSDLayers: []
+  importFileNodeState: 1
+  platformSettingsDirtyTick: 0
+  spriteSizeExpandChanged: 0
+  generateGOHierarchy: 0
+  textureAssetName: 
+  prefabAssetName: 
+  spriteLibAssetName: 
+  skeletonAssetName: 
+  secondarySpriteTextures: []

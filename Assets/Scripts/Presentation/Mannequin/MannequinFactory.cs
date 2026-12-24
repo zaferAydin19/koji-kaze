@@ -145,7 +145,8 @@ namespace KojiKaze.Presentation.Mannequin
             renderers.Add(sr);
         }
 
-        static ClothChain Chain(string name, Transform parent, KojiPresentationSettings settings,
+        /// <summary>Atkı / kafa bandı ucu şeridi (rig Koji de kullanır).</summary>
+        internal static ClothChain Chain(string name, Transform parent, KojiPresentationSettings settings,
             ClothChain.ChainKind kind, Transform anchor, KojiController koji, float phase, int order, Material material)
         {
             var go = new GameObject(name);
