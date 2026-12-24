@@ -170,6 +170,13 @@ namespace KojiKaze.Presentation
             var next = KojiAnimStateResolver.Resolve(controller.State, controller.Roll.Phase,
                 controller.Flip.IsFlipping, controller.Motor.Velocity.y, movement.apexVelocityThreshold, landing);
 
+            // İniş karesi: fizik dikey hızı FixedUpdate'te sıfırlar, controller yere değmeyi bir sonraki
+            // güncellemede görür. O arada "havada + vy ≈ 0" Apex'e geri dönüş gibi görünür. Düşüşten Apex'e
+            // ancak gerçekten yukarı doğru hız varsa dönülür (R2 bilinen sorun §6/1).
+            if (started && CurrentState == KojiAnimState.Fall && next == KojiAnimState.Apex
+                && controller.Motor.Velocity.y <= 0f)
+                next = KojiAnimState.Fall;
+
             bool animatorReady = animator != null && animator.isActiveAndEnabled && animator.runtimeAnimatorController != null;
             if (animatorReady) ResolveController();
 
